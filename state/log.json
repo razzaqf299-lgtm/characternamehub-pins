@@ -670,5 +670,65 @@
   "feed": "fantasy-place-names",
   "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-11-28/witch-coven-name-generator.png",
   "route": "csv"
+ },
+ {
+  "date": "2026-11-29",
+  "url": "https://characternamehub.com/megacorporation-name-generator/",
+  "slug": "megacorporation-name-generator",
+  "layout": "character",
+  "number": "1900+",
+  "title": "1900+ Ruthless Megacorporation Names With Meanings",
+  "board": "Fantasy Place Names",
+  "feed": "fantasy-place-names",
+  "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-11-29/megacorporation-name-generator.png",
+  "route": "csv"
+ },
+ {
+  "date": "2026-11-29",
+  "url": "https://characternamehub.com/dune-name-generator/",
+  "slug": "dune-name-generator",
+  "layout": "character",
+  "number": "900+",
+  "title": "900+ Epic Dune Names With Meanings",
+  "board": "Game & Anime Names",
+  "feed": "game-anime-names",
+  "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-11-29/dune-name-generator.png",
+  "route": "csv"
+ },
+ {
+  "date": "2026-11-29",
+  "url": "https://characternamehub.com/deep-gnome-name-generator/",
+  "slug": "deep-gnome-name-generator",
+  "layout": "list",
+  "number": "6200+",
+  "title": "6200+ Mysterious Deep Gnome Names With Meanings",
+  "board": "Fantasy Character Names",
+  "feed": "fantasy-character-names",
+  "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-11-29/deep-gnome-name-generator.png",
+  "route": "csv"
+ },
+ {
+  "date": "2026-11-29",
+  "url": "https://characternamehub.com/haif-orc-name-generator/",
+  "slug": "haif-orc-name-generator",
+  "layout": "list",
+  "number": "500+",
+  "title": "500+ Fierce Half-Orc Names With Meanings",
+  "board": "Fantasy Character Names",
+  "feed": "fantasy-character-names",
+  "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-11-29/haif-orc-name-generator.png",
+  "route": "csv"
+ },
+ {
+  "date": "2026-11-29",
+  "url": "https://characternamehub.com/hero-name-generator/",
+  "slug": "hero-name-generator",
+  "layout": "list",
+  "number": "3600+",
+  "title": "3600+ Legendary Hero Names With Meanings",
+  "board": "Fantasy Character Names",
+  "feed": "fantasy-character-names",
+  "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-11-29/hero-name-generator.png",
+  "route": "csv"
  }
 ]
