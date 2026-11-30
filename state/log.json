@@ -730,5 +730,65 @@
   "feed": "fantasy-character-names",
   "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-11-29/hero-name-generator.png",
   "route": "csv"
+ },
+ {
+  "date": "2026-11-30",
+  "url": "https://characternamehub.com/draenei-name-generator/",
+  "slug": "draenei-name-generator",
+  "layout": "list",
+  "number": "1000+",
+  "title": "1000+ Mystical Draenei Names With Meanings",
+  "board": "Game & Anime Names",
+  "feed": "game-anime-names",
+  "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-11-30/draenei-name-generator.png",
+  "route": "csv"
+ },
+ {
+  "date": "2026-11-30",
+  "url": "https://characternamehub.com/death-knight-name-generator/",
+  "slug": "death-knight-name-generator",
+  "layout": "list",
+  "number": "6000+",
+  "title": "6000+ Fearsome Death Knight Names With Meanings",
+  "board": "Fantasy Character Names",
+  "feed": "fantasy-character-names",
+  "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-11-30/death-knight-name-generator.png",
+  "route": "csv"
+ },
+ {
+  "date": "2026-11-30",
+  "url": "https://characternamehub.com/selkie-name-generator/",
+  "slug": "selkie-name-generator",
+  "layout": "list",
+  "number": "1900+",
+  "title": "1900+ Enchanting Selkie Names With Meanings",
+  "board": "Fantasy Character Names",
+  "feed": "fantasy-character-names",
+  "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-11-30/selkie-name-generator.png",
+  "route": "csv"
+ },
+ {
+  "date": "2026-11-30",
+  "url": "https://characternamehub.com/starfield-name-generator/",
+  "slug": "starfield-name-generator",
+  "layout": "list",
+  "number": "5600+",
+  "title": "5600+ Adventurous Starfield Names With Meanings",
+  "board": "Game & Anime Names",
+  "feed": "game-anime-names",
+  "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-11-30/starfield-name-generator.png",
+  "route": "csv"
+ },
+ {
+  "date": "2026-11-30",
+  "url": "https://characternamehub.com/vulcan-name-generator/",
+  "slug": "vulcan-name-generator",
+  "layout": "list",
+  "number": "600+",
+  "title": "600+ Logical Vulcan Names With Meanings",
+  "board": "Game & Anime Names",
+  "feed": "game-anime-names",
+  "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-11-30/vulcan-name-generator.png",
+  "route": "csv"
  }
 ]
