@@ -850,5 +850,65 @@
   "feed": "fantasy-creature-names",
   "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-01/lycan-name-generator.png",
   "route": "csv"
+ },
+ {
+  "date": "2026-12-02",
+  "url": "https://characternamehub.com/gladiator-name-generator/",
+  "slug": "gladiator-name-generator",
+  "layout": "list",
+  "number": "5000+",
+  "title": "5000+ Fierce Gladiator Names With Meanings",
+  "board": "Fantasy Character Names",
+  "feed": "fantasy-character-names",
+  "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-02/gladiator-name-generator.png",
+  "route": "csv"
+ },
+ {
+  "date": "2026-12-02",
+  "url": "https://characternamehub.com/one-piece-name-generator/",
+  "slug": "one-piece-name-generator",
+  "layout": "list",
+  "number": "2600+",
+  "title": "2600+ Legendary One Piece Names With Meanings",
+  "board": "Game & Anime Names",
+  "feed": "game-anime-names",
+  "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-02/one-piece-name-generator.png",
+  "route": "csv"
+ },
+ {
+  "date": "2026-12-02",
+  "url": "https://characternamehub.com/zelda-name-generator/",
+  "slug": "zelda-name-generator",
+  "layout": "list",
+  "number": "1000+",
+  "title": "1000+ Enchanting Zelda Names With Meanings",
+  "board": "Game & Anime Names",
+  "feed": "game-anime-names",
+  "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-02/zelda-name-generator.png",
+  "route": "csv"
+ },
+ {
+  "date": "2026-12-02",
+  "url": "https://characternamehub.com/warhammer-40k-name-generator/",
+  "slug": "warhammer-40k-name-generator",
+  "layout": "character",
+  "number": "7200+",
+  "title": "7200+ Grimdark Warhammer 40K Names With Meanings",
+  "board": "Game & Anime Names",
+  "feed": "game-anime-names",
+  "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-02/warhammer-40k-name-generator.png",
+  "route": "csv"
+ },
+ {
+  "date": "2026-12-02",
+  "url": "https://characternamehub.com/valkyrie-name-generator/",
+  "slug": "valkyrie-name-generator",
+  "layout": "character",
+  "number": "3600+",
+  "title": "3600+ Mighty Valkyrie Names With Meanings",
+  "board": "Fantasy Character Names",
+  "feed": "fantasy-character-names",
+  "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-02/valkyrie-name-generator.png",
+  "route": "csv"
  }
 ]
