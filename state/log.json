@@ -910,5 +910,65 @@
   "feed": "fantasy-character-names",
   "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-02/valkyrie-name-generator.png",
   "route": "csv"
+ },
+ {
+  "date": "2026-12-03",
+  "url": "https://characternamehub.com/unicorn-name-generator/",
+  "slug": "unicorn-name-generator",
+  "layout": "character",
+  "number": "10200+",
+  "title": "10200+ Magical Unicorn Names With Meanings",
+  "board": "Fantasy Creature Names",
+  "feed": "fantasy-creature-names",
+  "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-03/unicorn-name-generator.png",
+  "route": "csv"
+ },
+ {
+  "date": "2026-12-03",
+  "url": "https://characternamehub.com/celestial-name-generator/",
+  "slug": "celestial-name-generator",
+  "layout": "list",
+  "number": "3000+",
+  "title": "3000+ Divine Celestial Names With Meanings",
+  "board": "Fantasy Character Names",
+  "feed": "fantasy-character-names",
+  "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-03/celestial-name-generator.png",
+  "route": "csv"
+ },
+ {
+  "date": "2026-12-03",
+  "url": "https://characternamehub.com/elemental-name-generator/",
+  "slug": "elemental-name-generator",
+  "layout": "character",
+  "number": "4600+",
+  "title": "4600+ Primal Elemental Names With Meanings",
+  "board": "Fantasy Creature Names",
+  "feed": "fantasy-creature-names",
+  "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-03/elemental-name-generator.png",
+  "route": "csv"
+ },
+ {
+  "date": "2026-12-03",
+  "url": "https://characternamehub.com/giff-name-generator/",
+  "slug": "giff-name-generator",
+  "layout": "list",
+  "number": "4100+",
+  "title": "4100+ Proud Giff Names With Meanings",
+  "board": "Fantasy Character Names",
+  "feed": "fantasy-character-names",
+  "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-03/giff-name-generator.png",
+  "route": "csv"
+ },
+ {
+  "date": "2026-12-03",
+  "url": "https://characternamehub.com/stranger-things-name-generator/",
+  "slug": "stranger-things-name-generator",
+  "layout": "character",
+  "number": "2400+",
+  "title": "2400+ Spooky Stranger Things Names With Meanings",
+  "board": "Game & Anime Names",
+  "feed": "game-anime-names",
+  "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-03/stranger-things-name-generator.png",
+  "route": "csv"
  }
 ]
