@@ -970,5 +970,65 @@
   "feed": "game-anime-names",
   "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-03/stranger-things-name-generator.png",
   "route": "csv"
+ },
+ {
+  "date": "2026-12-04",
+  "url": "https://characternamehub.com/witch-name-generator/",
+  "slug": "witch-name-generator",
+  "layout": "list",
+  "number": "9800+",
+  "title": "9800+ Enchanting Witch Names With Meanings",
+  "board": "Fantasy Character Names",
+  "feed": "fantasy-character-names",
+  "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-04/witch-name-generator.png",
+  "route": "csv"
+ },
+ {
+  "date": "2026-12-04",
+  "url": "https://characternamehub.com/hobbit-name-generator/",
+  "slug": "hobbit-name-generator",
+  "layout": "list",
+  "number": "6500+",
+  "title": "6500+ Cozy Hobbit Names With Meanings",
+  "board": "Fantasy Character Names",
+  "feed": "fantasy-character-names",
+  "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-04/hobbit-name-generator.png",
+  "route": "csv"
+ },
+ {
+  "date": "2026-12-04",
+  "url": "https://characternamehub.com/plasmoid-name-generator/",
+  "slug": "plasmoid-name-generator",
+  "layout": "character",
+  "number": "200+",
+  "title": "200+ Gooey Plasmoid Names With Meanings",
+  "board": "Fantasy Character Names",
+  "feed": "fantasy-character-names",
+  "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-04/plasmoid-name-generator.png",
+  "route": "csv"
+ },
+ {
+  "date": "2026-12-04",
+  "url": "https://characternamehub.com/cowgirl-name-generator/",
+  "slug": "cowgirl-name-generator",
+  "layout": "character",
+  "number": "3100+",
+  "title": "3100+ Wild West Cowgirl Names With Meanings",
+  "board": "Game & Anime Names",
+  "feed": "game-anime-names",
+  "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-04/cowgirl-name-generator.png",
+  "route": "csv"
+ },
+ {
+  "date": "2026-12-04",
+  "url": "https://characternamehub.com/hunger-games-name-generator/",
+  "slug": "hunger-games-name-generator",
+  "layout": "list",
+  "number": "3300+",
+  "title": "3300+ Fierce Hunger Games Names With Meanings",
+  "board": "Game & Anime Names",
+  "feed": "game-anime-names",
+  "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-04/hunger-games-name-generator.png",
+  "route": "csv"
  }
 ]
