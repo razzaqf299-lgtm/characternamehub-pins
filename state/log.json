@@ -1030,5 +1030,65 @@
   "feed": "game-anime-names",
   "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-04/hunger-games-name-generator.png",
   "route": "csv"
+ },
+ {
+  "date": "2026-12-05",
+  "url": "https://characternamehub.com/fantasy-street-name-generator/",
+  "slug": "fantasy-street-name-generator",
+  "layout": "character",
+  "number": "1800+",
+  "title": "1800+ Charming Fantasy Street Names With Meanings",
+  "board": "Fantasy Place Names",
+  "feed": "fantasy-place-names",
+  "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-05/fantasy-street-name-generator.png",
+  "route": "csv"
+ },
+ {
+  "date": "2026-12-05",
+  "url": "https://characternamehub.com/prince-name-generator/",
+  "slug": "prince-name-generator",
+  "layout": "character",
+  "number": "800+",
+  "title": "800+ Noble Prince Names With Meanings",
+  "board": "Fantasy Character Names",
+  "feed": "fantasy-character-names",
+  "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-05/prince-name-generator.png",
+  "route": "csv"
+ },
+ {
+  "date": "2026-12-05",
+  "url": "https://characternamehub.com/star-wars-planet-name-generator/",
+  "slug": "star-wars-planet-name-generator",
+  "layout": "character",
+  "number": "1100+",
+  "title": "1100+ Epic Star Wars Planet Names With Meanings",
+  "board": "Fantasy Place Names",
+  "feed": "fantasy-place-names",
+  "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-05/star-wars-planet-name-generator.png",
+  "route": "csv"
+ },
+ {
+  "date": "2026-12-05",
+  "url": "https://characternamehub.com/arcane-name-generator/",
+  "slug": "arcane-name-generator",
+  "layout": "list",
+  "number": "1600+",
+  "title": "1600+ Gritty Arcane Names With Meanings",
+  "board": "Game & Anime Names",
+  "feed": "game-anime-names",
+  "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-05/arcane-name-generator.png",
+  "route": "csv"
+ },
+ {
+  "date": "2026-12-05",
+  "url": "https://characternamehub.com/sorcerer-name-generator/",
+  "slug": "sorcerer-name-generator",
+  "layout": "list",
+  "number": "9600+",
+  "title": "9600+ Powerful Sorcerer Names With Meanings",
+  "board": "Fantasy Character Names",
+  "feed": "fantasy-character-names",
+  "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-05/sorcerer-name-generator.png",
+  "route": "csv"
  }
 ]
