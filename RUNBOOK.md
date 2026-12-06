@@ -5,6 +5,11 @@ Each daily run makes **5 pins** for 5 different tool pages and publishes them th
 
 Never pin test designs. Never reuse a URL that is already in `state/log.json`.
 
+**No repeated URLs (Hamza's rule since 2026-12-06):** a tool URL must never be pinned a second time before at
+least one full month of regular pinning is complete. For this 30-day campaign that means every one of the
+150 pins links to a different tool. `check_urls.py` enforces it at two points (steps 2 and 11). If it
+prints "REPEATED URL", drop that URL, take the next unused one from the queue, and never override the check.
+
 ## 0. Setup
 ```bash
 git clone --depth 1 https://github.com/razzaqf299-lgtm/characternamehub-pins pins && cd pins
@@ -27,6 +32,7 @@ Build the "already pinned" set from ALL of these, then take the first 5 URLs fro
 - every URL in `state/skip.txt` (lines starting with `#` are comments) — includes pages Hamza pinned
   by hand before the campaign;
 - every `<link>` already in any `feeds/*.xml` file.
+Run `python3 check_urls.py URL1 URL2 URL3 URL4 URL5` on the 5 picks; it must print OK.
 Compare URLs normalized (lowercase, no trailing slash, ignore the `/fantasy-character-names/` path
 prefix, so the same tool page is never pinned twice under two paths). The 5 picked URLs must also be
 distinct from each other. If the queue runs out, stop and report it — never reuse a URL to fill a slot.
@@ -119,6 +125,8 @@ Then commit and push (the image, the feed file, and the log together). Pinterest
 within ~24 hours and publishes them on the feed's board, oldest first. Do not use Metricool any more.
 
 ## 11. Log and report
+Before committing a bulk-upload CSV, run `python3 check_urls.py --csv csv/DATE.csv`. It must print OK,
+meaning none of its links was pinned on an earlier day by any route (log, skip list, feeds, earlier CSVs).
 Append to `state/log.json`: {date, url, slug, layout, number, title, board, feed, image_url, route: "rss"}.
 Commit and push. Check that `https://characternamehub.com/pin-feeds/FEED_SLUG.xml` returns HTTP 200 and
 contains the new item (if it returns 404, the WPCode snippet is not active yet — the items are still saved
