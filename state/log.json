@@ -1090,5 +1090,65 @@
   "feed": "fantasy-character-names",
   "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-05/sorcerer-name-generator.png",
   "route": "csv"
+ },
+ {
+  "date": "2026-12-06",
+  "url": "https://characternamehub.com/rohirrim-name-generator/",
+  "slug": "rohirrim-name-generator",
+  "layout": "list",
+  "number": "7300+",
+  "title": "7300+ Proud Rohirrim Names With Meanings",
+  "board": "Fantasy Character Names",
+  "feed": "fantasy-character-names",
+  "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-06/rohirrim-name-generator.png",
+  "route": "csv"
+ },
+ {
+  "date": "2026-12-06",
+  "url": "https://characternamehub.com/jester-name-generator/",
+  "slug": "jester-name-generator",
+  "layout": "character",
+  "number": "1600+",
+  "title": "1600+ Witty Jester Names With Meanings",
+  "board": "Fantasy Character Names",
+  "feed": "fantasy-character-names",
+  "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-06/jester-name-generator.png",
+  "route": "csv"
+ },
+ {
+  "date": "2026-12-06",
+  "url": "https://characternamehub.com/elden-ring-name-generator/",
+  "slug": "elden-ring-name-generator",
+  "layout": "list",
+  "number": "3600+",
+  "title": "3600+ Legendary Elden Ring Names With Meanings",
+  "board": "Game & Anime Names",
+  "feed": "game-anime-names",
+  "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-06/elden-ring-name-generator.png",
+  "route": "csv"
+ },
+ {
+  "date": "2026-12-06",
+  "url": "https://characternamehub.com/street-gang-name-generator/",
+  "slug": "street-gang-name-generator",
+  "layout": "character",
+  "number": "1900+",
+  "title": "1900+ Tough Street Gang Names With Meanings",
+  "board": "Game & Anime Names",
+  "feed": "game-anime-names",
+  "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-06/street-gang-name-generator.png",
+  "route": "csv"
+ },
+ {
+  "date": "2026-12-06",
+  "url": "https://characternamehub.com/forsaken-name-generator/",
+  "slug": "forsaken-name-generator",
+  "layout": "list",
+  "number": "4100+",
+  "title": "4100+ Haunting Forsaken Names With Meanings",
+  "board": "Game & Anime Names",
+  "feed": "game-anime-names",
+  "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-06/forsaken-name-generator.png",
+  "route": "csv"
  }
 ]
