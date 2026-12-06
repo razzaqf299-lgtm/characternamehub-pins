@@ -53,14 +53,22 @@ Gives the H1, `number` (stated number on the page, else the rounded count of uni
 generator really produces, else 500+), and 12 male / 12 female names when the tool splits by gender.
 Numbers never use commas (1800+, not 1,800+).
 
-## 4. Choose ONE layout by the nature of the tool
-- **list** — people, races and classes with real male/female names (`has_gender_split` true):
-  elves, dwarves, witches, paladins, vampire hunters… Background = a painted scene of that
-  creature's world (no people in it).
-- **character** — everything else: creatures and monsters (dragon, werewolf, kaiju, hellhound),
-  places and groups (kingdom, city, guild, clan, ship, planet), and other generators (titles,
-  techniques, usernames), or when names could not be extracted. Painting = the creature/character
-  itself, or the place/thing, instantly recognizable at first glance.
+## 4. Choose the layout: 4 text overlays + 1 name list per day (Hamza's rule since 2026-12-06)
+Hamza's outbound clicks come mostly from the **text overlay** design (`character` layout), so every
+day has **exactly 1 `list` pin and 4 `character` pins**. Do not decide by tool type alone.
+- **character (text overlay), 4 per day.** A painting of the subject, instantly recognizable at
+  first glance, with the big glowing number, NAMES heading and WITH MEANINGS line. For people, races
+  and classes (elf, fairy, witch, paladin…), paint one full-body character of that kind. For creatures,
+  paint the creature. For places and groups (kingdom, city, guild, gang, ship, planet), paint the place
+  or the group. For title or username tools, paint a fitting scene. Franchise tools follow the rule in
+  step 5: an original figure or scene that evokes the genre, never the copyrighted characters.
+- **list (Male and Female name columns), exactly 1 per day.** Pick it from the day's tools that have
+  real male/female names (`has_gender_split` true). Prefer the one whose names are its main appeal and
+  whose subject is hardest to paint well. A franchise tool (Harry Potter, Hazbin Hotel, anime, a game
+  race) is ideal, because its characters cannot be painted anyway. The background is a painted scene of
+  that world with no people in it.
+- If none of the day's 5 tools has a gender split, make all 5 text overlays and say so in the report.
+  Never swap in another URL just to get a list pin.
 
 ## 5. Generate the painting (free tier: FLUX.2 klein 9B)
 ```bash
