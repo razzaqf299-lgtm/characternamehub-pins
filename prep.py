@@ -80,8 +80,12 @@ def main():
         data = {"error": str(e)}
 
     count = data.get("count", 0) if "error" not in data else 0
+    # pages that state their exact size in the body: "It holds 3,682 unique names"
+    body_count = [int(n.replace(",", "")) for n in re.findall(r"(\d[\d,]{1,6})\s+unique\s+names", clean(html), re.I)]
     if stated:
         number = f"{stated}+"
+    elif body_count and max(body_count) >= 50:
+        number = f"{round_down(max(body_count))}+"
     elif count >= 50:
         number = f"{round_down(count)}+"
     else:
