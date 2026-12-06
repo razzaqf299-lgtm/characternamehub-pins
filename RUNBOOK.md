@@ -31,6 +31,14 @@ Compare URLs normalized (lowercase, no trailing slash, ignore the `/fantasy-char
 prefix, so the same tool page is never pinned twice under two paths). The 5 picked URLs must also be
 distinct from each other. If the queue runs out, stop and report it — never reuse a URL to fill a slot.
 
+**Pinterest demand comes first (Hamza's rule since 2026-12-06).** `queue.txt` is ordered by expected
+Pinterest demand, so taking URLs in queue order already prioritizes it. Top: fantasy aesthetics,
+writers' OC and title tools, D&D races and classes, and the big Pinterest fandoms (fairy, mermaid, angel/demon,
+Hazbin Hotel, Harry Potter, Warrior Cats, Wings of Fire, anime, Pokemon, cozy games). Plus the near-empty
+Pokemon and Dragon boards. Middle: the other tools. Bottom: shooters, esports, mobile-game clans, gamertags and
+usernames, which have little Pinterest audience. Never skip down the queue for variety, and when a new tool
+is added to `queue.txt`, insert it at the place its Pinterest demand deserves (not at the end).
+
 ## 3. Prepare each tool
 ```bash
 python3 prep.py URL state/data/SLUG.json
