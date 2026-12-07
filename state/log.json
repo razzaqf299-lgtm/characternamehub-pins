@@ -1150,5 +1150,65 @@
   "feed": "game-anime-names",
   "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-06/forsaken-name-generator.png",
   "route": "csv"
+ },
+ {
+  "date": "2026-12-07",
+  "url": "https://characternamehub.com/fantasy-character-names/fairy-name-generator/",
+  "slug": "fairy-name-generator",
+  "layout": "character",
+  "number": "7100+",
+  "title": "7100+ Whimsical Fairy Names With Meanings",
+  "board": "Fantasy Character Names",
+  "feed": "fantasy-character-names",
+  "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-07/fairy-name-generator.png",
+  "route": "csv"
+ },
+ {
+  "date": "2026-12-07",
+  "url": "https://characternamehub.com/mermaid-name-generator/",
+  "slug": "mermaid-name-generator",
+  "layout": "character",
+  "number": "71200+",
+  "title": "71200+ Enchanting Mermaid Names With Meanings",
+  "board": "Fantasy Creature Names",
+  "feed": "fantasy-creature-names",
+  "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-07/mermaid-name-generator.png",
+  "route": "csv"
+ },
+ {
+  "date": "2026-12-07",
+  "url": "https://characternamehub.com/hazbin-hotel-name-generator/",
+  "slug": "hazbin-hotel-name-generator",
+  "layout": "list",
+  "number": "550+",
+  "title": "550+ Sinful Hazbin Hotel Names With Meanings",
+  "board": "Game & Anime Names",
+  "feed": "game-anime-names",
+  "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-07/hazbin-hotel-name-generator.png",
+  "route": "csv"
+ },
+ {
+  "date": "2026-12-07",
+  "url": "https://characternamehub.com/pokemon-nickname-generator/",
+  "slug": "pokemon-nickname-generator",
+  "layout": "character",
+  "number": "750+",
+  "title": "750+ Cute Pokemon Nicknames With Meanings",
+  "board": "Pokemon Names",
+  "feed": "pokemon-names",
+  "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-07/pokemon-nickname-generator.png",
+  "route": "csv"
+ },
+ {
+  "date": "2026-12-07",
+  "url": "https://characternamehub.com/harry-potter-name-generator/",
+  "slug": "harry-potter-name-generator",
+  "layout": "character",
+  "number": "1000+",
+  "title": "1000+ Magical Harry Potter Names With Meanings",
+  "board": "Game & Anime Names",
+  "feed": "game-anime-names",
+  "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-07/harry-potter-name-generator.png",
+  "route": "csv"
  }
 ]
