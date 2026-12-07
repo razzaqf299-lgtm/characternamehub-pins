@@ -3,3 +3,4 @@ work/
 pages/
 .env
 *.img
+__pycache__/
