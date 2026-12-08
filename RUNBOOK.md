@@ -1,13 +1,13 @@
 # Daily Pinterest pin run — characternamehub.com
 
-Each daily run makes **5 pins** for 5 different tool pages and publishes them through
-**Pinterest RSS auto-publish** (Metricool's free plan stops at 20 pins/month, so it is no longer used). The campaign runs for **30 days / 150 pins** (Nov 17 – Dec 16, 2026, UTC run dates).
+Each daily run makes **6 pins** for 6 different tool pages (5 per day until 2026-12-08; Hamza raised it to 6 from 2026-12-09) and publishes them through
+**Pinterest RSS auto-publish** (Metricool's free plan stops at 20 pins/month, so it is no longer used). The campaign runs for **30 days** (Nov 17 – Dec 16, 2026, UTC run dates), ending at **154 pins** (106 after Dec 8 + 6 × 8 days).
 
 Never pin test designs. Never reuse a URL that is already in `state/log.json`.
 
 **No repeated URLs (Hamza's rule since 2026-12-06):** a tool URL must never be pinned a second time before at
 least one full month of regular pinning is complete. For this 30-day campaign that means every one of the
-150 pins links to a different tool. `check_urls.py` enforces it at two points (steps 2 and 11). If it
+154 pins links to a different tool. `check_urls.py` enforces it at two points (steps 2 and 11). If it
 prints "REPEATED URL", drop that URL, take the next unused one from the queue, and never override the check.
 
 ## 0. Setup
@@ -23,18 +23,18 @@ Hamza's site serves them at `https://characternamehub.com/pin-feeds/<slug>.xml` 
 
 ## 1. Check the campaign
 Read `state/log.json` (a list of posted pins). Stop and report "campaign finished" if it already has
-150 entries or today's UTC date is after 2026-12-16. Skip any URL listed in `state/skip.txt`.
+154 entries or today's UTC date is after 2026-12-16 (if fewer than 6 slots remain below 154, make only that many). Skip any URL listed in `state/skip.txt`.
 
-## 2. Pick 5 URLs
+## 2. Pick 6 URLs
 **Every pin must link to a URL that has never been pinned before — on any day, by any route.**
-Build the "already pinned" set from ALL of these, then take the first 5 URLs from `queue.txt` not in it:
+Build the "already pinned" set from ALL of these, then take the first 6 URLs from `queue.txt` not in it:
 - every `url` in `state/log.json`;
 - every URL in `state/skip.txt` (lines starting with `#` are comments) — includes pages Hamza pinned
   by hand before the campaign;
 - every `<link>` already in any `feeds/*.xml` file.
-Run `python3 check_urls.py URL1 URL2 URL3 URL4 URL5` on the 5 picks; it must print OK.
+Run `python3 check_urls.py URL1 URL2 URL3 URL4 URL5 URL6` on the 6 picks; it must print OK.
 Compare URLs normalized (lowercase, no trailing slash, ignore the `/fantasy-character-names/` path
-prefix, so the same tool page is never pinned twice under two paths). The 5 picked URLs must also be
+prefix, so the same tool page is never pinned twice under two paths). The 6 picked URLs must also be
 distinct from each other. If the queue runs out, stop and report it — never reuse a URL to fill a slot.
 
 **Pinterest demand comes first (Hamza's rule since 2026-12-06).** `queue.txt` is ordered by expected
@@ -53,10 +53,10 @@ Gives the H1, `number` (stated number on the page, else the rounded count of uni
 generator really produces, else 500+), and 12 male / 12 female names when the tool splits by gender.
 Numbers never use commas (1800+, not 1,800+).
 
-## 4. Choose the layout: 4 text overlays + 1 name list per day (Hamza's rule since 2026-12-06)
+## 4. Choose the layout: 5 text overlays + 1 name list per day (Hamza's rule since 2026-12-09)
 Hamza's outbound clicks come mostly from the **text overlay** design (`character` layout), so every
-day has **exactly 1 `list` pin and 4 `character` pins**. Do not decide by tool type alone.
-- **character (text overlay), 4 per day.** A painting of the subject, instantly recognizable at
+day has **exactly 1 `list` pin and 5 `character` pins**. Do not decide by tool type alone.
+- **character (text overlay), 5 per day.** A painting of the subject, instantly recognizable at
   first glance, with the big glowing number, NAMES heading and WITH MEANINGS line. For people, races
   and classes (elf, fairy, witch, paladin…), paint one full-body character of that kind. For creatures,
   paint the creature. For places and groups (kingdom, city, guild, gang, ship, planet), paint the place
@@ -67,7 +67,7 @@ day has **exactly 1 `list` pin and 4 `character` pins**. Do not decide by tool t
   whose subject is hardest to paint well. A franchise tool (Harry Potter, Hazbin Hotel, anime, a game
   race) is ideal, because its characters cannot be painted anyway. The background is a painted scene of
   that world with no people in it.
-- If none of the day's 5 tools has a gender split, make all 5 text overlays and say so in the report.
+- If none of the day's 6 tools has a gender split, make all 6 text overlays and say so in the report.
   Never swap in another URL just to get a list pin.
 
 ## 5. Generate the painting (free tier: FLUX.2 klein 9B)
@@ -117,7 +117,7 @@ are connected in Pinterest; never invent a new feed slug. Never put an unrelated
 
 **Every feed must contain at least one item** (Pinterest will not connect an empty feed). Before picking
 the day's URLs, check each feed in `feeds/boards.json`; for every feed with 0 items, pick the first unused
-queue URL that fits it and make that pin too, even if the day then has more than 5 pins (max 6).
+queue URL that fits it and make that pin too, even if the day then has more than 6 pins (max 7).
 
 ## 9. Title and description
 - **Title:** `NUMBER ADJECTIVE SUBJECT Names With Meanings` — e.g. *2300+ Mysterious Dark Elf Names
@@ -138,5 +138,5 @@ meaning none of its links was pinned on an earlier day by any route (log, skip l
 Append to `state/log.json`: {date, url, slug, layout, number, title, board, feed, image_url, route: "rss"}.
 Commit and push. Check that `https://characternamehub.com/pin-feeds/FEED_SLUG.xml` returns HTTP 200 and
 contains the new item (if it returns 404, the WPCode snippet is not active yet — the items are still saved
-in the repo and will publish once it is). Then send a short report: the 5 titles, boards, and any problems
+in the repo and will publish once it is). Then send a short report: the 6 titles, boards, and any problems
 (generator failures, fallback model, feed URL not reachable).
