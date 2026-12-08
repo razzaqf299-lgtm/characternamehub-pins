@@ -1210,5 +1210,65 @@
   "feed": "game-anime-names",
   "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-07/harry-potter-name-generator.png",
   "route": "csv"
+ },
+ {
+  "date": "2026-12-08",
+  "url": "https://characternamehub.com/eladrin-name-generator/",
+  "slug": "eladrin-name-generator",
+  "layout": "character",
+  "number": "46200+",
+  "title": "46200+ Mystical Eladrin Names With Meanings",
+  "board": "Fantasy Character Names",
+  "feed": "fantasy-character-names",
+  "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-08/eladrin-name-generator.png",
+  "route": "csv"
+ },
+ {
+  "date": "2026-12-08",
+  "url": "https://characternamehub.com/fallen-angel-name-generator/",
+  "slug": "fallen-angel-name-generator",
+  "layout": "character",
+  "number": "1000+",
+  "title": "1000+ Dark Fallen Angel Names With Meanings",
+  "board": "Fantasy Character Names",
+  "feed": "fantasy-character-names",
+  "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-08/fallen-angel-name-generator.png",
+  "route": "csv"
+ },
+ {
+  "date": "2026-12-08",
+  "url": "https://characternamehub.com/warrior-cat-name-generator/",
+  "slug": "warrior-cat-name-generator",
+  "layout": "character",
+  "number": "10800+",
+  "title": "10800+ Brave Warrior Cat Names With Meanings",
+  "board": "Game & Anime Names",
+  "feed": "game-anime-names",
+  "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-08/warrior-cat-name-generator.png",
+  "route": "csv"
+ },
+ {
+  "date": "2026-12-08",
+  "url": "https://characternamehub.com/japanese-dragon-name-generator/",
+  "slug": "japanese-dragon-name-generator",
+  "layout": "character",
+  "number": "10400+",
+  "title": "10400+ Majestic Japanese Dragon Names With Meanings",
+  "board": "Dragon Names Ideas",
+  "feed": "dragon-names",
+  "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-08/japanese-dragon-name-generator.png",
+  "route": "csv"
+ },
+ {
+  "date": "2026-12-08",
+  "url": "https://characternamehub.com/jujutsu-kaisen-name-generator/",
+  "slug": "jujutsu-kaisen-name-generator",
+  "layout": "list",
+  "number": "1300+",
+  "title": "1300+ Cursed Jujutsu Kaisen Names With Meanings",
+  "board": "Game & Anime Names",
+  "feed": "game-anime-names",
+  "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-08/jujutsu-kaisen-name-generator.png",
+  "route": "csv"
  }
 ]
