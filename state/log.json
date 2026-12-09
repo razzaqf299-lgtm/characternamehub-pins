@@ -1270,5 +1270,77 @@
   "feed": "game-anime-names",
   "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-08/jujutsu-kaisen-name-generator.png",
   "route": "csv"
+ },
+ {
+  "date": "2026-12-09",
+  "url": "https://characternamehub.com/shadar-kai-name-generator/",
+  "slug": "shadar-kai-name-generator",
+  "layout": "character",
+  "number": "1000+",
+  "title": "1000+ Haunting Shadar-Kai Names With Meanings",
+  "board": "Fantasy Character Names",
+  "feed": "fantasy-character-names",
+  "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-09/shadar-kai-name-generator.png",
+  "route": "csv"
+ },
+ {
+  "date": "2026-12-09",
+  "url": "https://characternamehub.com/necromancer-name-generator/",
+  "slug": "necromancer-name-generator",
+  "layout": "character",
+  "number": "54200+",
+  "title": "54200+ Dark Necromancer Names With Meanings",
+  "board": "Fantasy Character Names",
+  "feed": "fantasy-character-names",
+  "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-09/necromancer-name-generator.png",
+  "route": "csv"
+ },
+ {
+  "date": "2026-12-09",
+  "url": "https://characternamehub.com/fantasy-character-names/angel-name-generator/",
+  "slug": "angel-name-generator",
+  "layout": "character",
+  "number": "3800+",
+  "title": "3800+ Divine Angel Names With Meanings",
+  "board": "Fantasy Character Names",
+  "feed": "fantasy-character-names",
+  "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-09/angel-name-generator.png",
+  "route": "csv"
+ },
+ {
+  "date": "2026-12-09",
+  "url": "https://characternamehub.com/wings-of-fire-name-generator/",
+  "slug": "wings-of-fire-name-generator",
+  "layout": "character",
+  "number": "2000+",
+  "title": "2000+ Fierce Wings of Fire Names With Meanings",
+  "board": "Dragon Names Ideas",
+  "feed": "dragon-names",
+  "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-09/wings-of-fire-name-generator.png",
+  "route": "csv"
+ },
+ {
+  "date": "2026-12-09",
+  "url": "https://characternamehub.com/naruto-name-generator/",
+  "slug": "naruto-name-generator",
+  "layout": "list",
+  "number": "8300+",
+  "title": "8300+ Legendary Naruto Names With Meanings",
+  "board": "Game & Anime Names",
+  "feed": "game-anime-names",
+  "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-09/naruto-name-generator.png",
+  "route": "csv"
+ },
+ {
+  "date": "2026-12-09",
+  "url": "https://characternamehub.com/elven-city-name-generator/",
+  "slug": "elven-city-name-generator",
+  "layout": "character",
+  "number": "1100+",
+  "title": "1100+ Enchanting Elven City Names With Meanings",
+  "board": "Fantasy Place Names",
+  "feed": "fantasy-place-names",
+  "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-09/elven-city-name-generator.png",
+  "route": "csv"
  }
 ]
