@@ -3,3 +3,6 @@ https://characternamehub.com/dragonborn-name-generator/
 https://characternamehub.com/fantasy-character-names/elf-name-generator/
 https://characternamehub.com/haif-elf-name-generator/
 https://characternamehub.com/pokemon-name-generator/
+# Already pinned under typo URLs (haif-elf above, haif-orc in log.json), which now 301-redirect here - same tools, never pin again
+https://characternamehub.com/half-elf-name-generator/
+https://characternamehub.com/half-orc-name-generator/

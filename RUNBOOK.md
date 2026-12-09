@@ -45,6 +45,18 @@ Pokemon and Dragon boards. Middle: the other tools. Bottom: shooters, esports, m
 usernames, which have little Pinterest audience. Never skip down the queue for variety, and when a new tool
 is added to `queue.txt`, insert it at the place its Pinterest demand deserves (not at the end).
 
+**Christmas elf focus (Hamza's rule since 2026-12-09).** Elf pins have good demand and low competition
+before Christmas, so every never-pinned elf tool (high elf, moon elf, Sindarin, blood elf, Bosmer…) sits at
+the top of `queue.txt` and goes out first. If a new elf page appears on the site (check the sitemap at
+`https://characternamehub.com/sitemap_index.xml` for "elf"/"elven" URLs not yet in the queue, log, skip list,
+feeds or CSVs), insert it at the top too. The no-repeat rule still wins: an elf URL that was already pinned is
+never pinned again, and when the unused elf tools run out, continue in normal queue order. For elf
+paintings, prefer a wintry setting (snowy forest, frost, warm lantern light) so the pins feel seasonal, while
+keeping the elf itself instantly recognizable (pointed ears, elven clothing).
+
+**Redirects:** some old URLs 301-redirect to a different page (e.g. `haif-elf` → `half-elf`). A redirect
+target of an already-pinned URL counts as already pinned; add it to `state/skip.txt`.
+
 ## 3. Prepare each tool
 ```bash
 python3 prep.py URL state/data/SLUG.json
@@ -114,6 +126,10 @@ Copy the PNG to `pins/DATE/SLUG.png` in this repo, commit and push. The public l
 Read `feeds/boards.json` and choose the ONE feed whose `use_for` best fits the tool. Only these 6 feeds
 are connected in Pinterest; never invent a new feed slug. Never put an unrelated tool on a topic feed
 (e.g. Jedi or titles are NOT dragon names; Dragon Age is a game -> `game-anime-names`).
+
+**CSV board for elf tools:** in the bulk-upload CSV, elf tools go on Hamza's existing **Elf Name Ideas** board
+(Bosmer and other wood-elf tools on **Wood Elf Names**). Those boards have no feed, so record the item in the
+`fantasy-character-names` feed and log `board` as the CSV board name.
 
 **Every feed must contain at least one item** (Pinterest will not connect an empty feed). Before picking
 the day's URLs, check each feed in `feeds/boards.json`; for every feed with 0 items, pick the first unused
