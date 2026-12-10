@@ -1342,5 +1342,77 @@
   "feed": "fantasy-place-names",
   "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-09/elven-city-name-generator.png",
   "route": "csv"
+ },
+ {
+  "date": "2026-12-10",
+  "url": "https://characternamehub.com/high-elf-name-generator/",
+  "slug": "high-elf-name-generator",
+  "layout": "character",
+  "number": "2300+",
+  "title": "2300+ Regal High Elf Names With Meanings",
+  "board": "Elf Name Ideas",
+  "feed": "fantasy-character-names",
+  "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-10/high-elf-name-generator.png",
+  "route": "csv"
+ },
+ {
+  "date": "2026-12-10",
+  "url": "https://characternamehub.com/moon-elf-name-generator/",
+  "slug": "moon-elf-name-generator",
+  "layout": "character",
+  "number": "8500+",
+  "title": "8500+ Mystical Moon Elf Names With Meanings",
+  "board": "Elf Name Ideas",
+  "feed": "fantasy-character-names",
+  "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-10/moon-elf-name-generator.png",
+  "route": "csv"
+ },
+ {
+  "date": "2026-12-10",
+  "url": "https://characternamehub.com/sindarin-name-generator/",
+  "slug": "sindarin-name-generator",
+  "layout": "character",
+  "number": "500+",
+  "title": "500+ Elegant Sindarin Names With Meanings",
+  "board": "Elf Name Ideas",
+  "feed": "fantasy-character-names",
+  "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-10/sindarin-name-generator.png",
+  "route": "csv"
+ },
+ {
+  "date": "2026-12-10",
+  "url": "https://characternamehub.com/blood-elf-name-generator/",
+  "slug": "blood-elf-name-generator",
+  "layout": "character",
+  "number": "9700+",
+  "title": "9700+ Noble Blood Elf Names With Meanings",
+  "board": "Elf Name Ideas",
+  "feed": "fantasy-character-names",
+  "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-10/blood-elf-name-generator.png",
+  "route": "csv"
+ },
+ {
+  "date": "2026-12-10",
+  "url": "https://characternamehub.com/bosmer-name-generator/",
+  "slug": "bosmer-name-generator",
+  "layout": "character",
+  "number": "4600+",
+  "title": "4600+ Wild Bosmer Names With Meanings",
+  "board": "Wood Elf Names",
+  "feed": "fantasy-character-names",
+  "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-10/bosmer-name-generator.png",
+  "route": "csv"
+ },
+ {
+  "date": "2026-12-10",
+  "url": "https://characternamehub.com/percy-jackson-name-generator/",
+  "slug": "percy-jackson-name-generator",
+  "layout": "list",
+  "number": "6000+",
+  "title": "6000+ Epic Percy Jackson Names With Meanings",
+  "board": "Game & Anime Names",
+  "feed": "game-anime-names",
+  "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-10/percy-jackson-name-generator.png",
+  "route": "csv"
  }
 ]
