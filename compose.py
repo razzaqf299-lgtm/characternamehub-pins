@@ -160,7 +160,15 @@ def name_list(spec):
     white, black = (255, 255, 255, 255), (0, 0, 0, 255)
 
     y = 80
-    y = centered(d, y, head, f_head, white, stroke=7, stroke_fill=black) + 26
+    if spec.get("split_heading"):
+        # long titles: number on its own line so the heading stays big
+        line2 = f"{spec['subject']} {spec.get('noun', 'Names')}"
+        f_num = font("Montserrat", 130, 900)
+        f_l2 = fit("Montserrat", line2, W - 70, 120, 900)
+        y = centered(d, y, spec["number"], f_num, white, stroke=7, stroke_fill=black) + 18
+        y = centered(d, y, line2, f_l2, white, stroke=7, stroke_fill=black) + 26
+    else:
+        y = centered(d, y, head, f_head, white, stroke=7, stroke_fill=black) + 26
     y = centered(d, y, spec.get("subline", "With Meanings"), f_sub, accent + (255,), stroke=5, stroke_fill=black) + 80
 
     cols = [(W // 4 + 5, "Male", male), (3 * W // 4 - 5, "Female", female)]
