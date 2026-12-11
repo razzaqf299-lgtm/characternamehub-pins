@@ -1414,5 +1414,77 @@
   "feed": "game-anime-names",
   "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-10/percy-jackson-name-generator.png",
   "route": "csv"
+ },
+ {
+  "date": "2026-12-11",
+  "url": "https://characternamehub.com/tabaxi-name-generator/",
+  "slug": "tabaxi-name-generator",
+  "layout": "character",
+  "number": "1000+",
+  "title": "1000+ Agile Tabaxi Names With Meanings",
+  "board": "Fantasy Character Names",
+  "feed": "fantasy-character-names",
+  "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-11/tabaxi-name-generator.png",
+  "route": "csv"
+ },
+ {
+  "date": "2026-12-11",
+  "url": "https://characternamehub.com/fantasy-character-names/demon-name-generator/",
+  "slug": "demon-name-generator",
+  "layout": "character",
+  "number": "6900+",
+  "title": "6900+ Sinister Demon Names With Meanings",
+  "board": "Fantasy Character Names",
+  "feed": "fantasy-character-names",
+  "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-11/demon-name-generator.png",
+  "route": "csv"
+ },
+ {
+  "date": "2026-12-11",
+  "url": "https://characternamehub.com/pokemon-trainer-name-generator/",
+  "slug": "pokemon-trainer-name-generator",
+  "layout": "character",
+  "number": "200+",
+  "title": "200+ Bold Pokemon Trainer Names With Meanings",
+  "board": "Pokemon Names",
+  "feed": "pokemon-names",
+  "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-11/pokemon-trainer-name-generator.png",
+  "route": "csv"
+ },
+ {
+  "date": "2026-12-11",
+  "url": "https://characternamehub.com/baldurs-gate-3-name-generator/",
+  "slug": "baldurs-gate-3-name-generator",
+  "layout": "list",
+  "number": "10100+",
+  "title": "10100+ Heroic Baldur's Gate 3 Names With Meanings",
+  "board": "Game & Anime Names",
+  "feed": "game-anime-names",
+  "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-11/baldurs-gate-3-name-generator.png",
+  "route": "csv"
+ },
+ {
+  "date": "2026-12-11",
+  "url": "https://characternamehub.com/regency-name-generator/",
+  "slug": "regency-name-generator",
+  "layout": "character",
+  "number": "2900+",
+  "title": "2900+ Elegant Regency Names With Meanings",
+  "board": "Game & Anime Names",
+  "feed": "game-anime-names",
+  "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-11/regency-name-generator.png",
+  "route": "csv"
+ },
+ {
+  "date": "2026-12-11",
+  "url": "https://characternamehub.com/aasimar-name-generator/",
+  "slug": "aasimar-name-generator",
+  "layout": "character",
+  "number": "18300+",
+  "title": "18300+ Radiant Aasimar Names With Meanings",
+  "board": "Fantasy Character Names",
+  "feed": "fantasy-character-names",
+  "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-11/aasimar-name-generator.png",
+  "route": "csv"
  }
 ]
