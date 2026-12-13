@@ -1558,5 +1558,77 @@
   "feed": "fantasy-character-names",
   "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-12/nymph-name-generator.png",
   "route": "csv"
+ },
+ {
+  "date": "2026-12-13",
+  "url": "https://characternamehub.com/anime-name-generator/",
+  "slug": "anime-name-generator",
+  "layout": "list",
+  "number": "1100+",
+  "title": "1100+ Cool Anime Names With Meanings",
+  "board": "Game & Anime Names",
+  "feed": "game-anime-names",
+  "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-13/anime-name-generator.png",
+  "route": "csv"
+ },
+ {
+  "date": "2026-12-13",
+  "url": "https://characternamehub.com/the-witcher-name-generator/",
+  "slug": "the-witcher-name-generator",
+  "layout": "character",
+  "number": "2500+",
+  "title": "2500+ Grim Witcher Names With Meanings",
+  "board": "Game & Anime Names",
+  "feed": "game-anime-names",
+  "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-13/the-witcher-name-generator.png",
+  "route": "csv"
+ },
+ {
+  "date": "2026-12-13",
+  "url": "https://characternamehub.com/bard-name-generator/",
+  "slug": "bard-name-generator",
+  "layout": "character",
+  "number": "3000+",
+  "title": "3000+ Charming Bard Names With Meanings",
+  "board": "Fantasy Character Names",
+  "feed": "fantasy-character-names",
+  "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-13/bard-name-generator.png",
+  "route": "csv"
+ },
+ {
+  "date": "2026-12-13",
+  "url": "https://characternamehub.com/plague-doctor-name-generator/",
+  "slug": "plague-doctor-name-generator",
+  "layout": "character",
+  "number": "850+",
+  "title": "850+ Eerie Plague Doctor Names With Meanings",
+  "board": "Fantasy Character Names",
+  "feed": "fantasy-character-names",
+  "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-13/plague-doctor-name-generator.png",
+  "route": "csv"
+ },
+ {
+  "date": "2026-12-13",
+  "url": "https://characternamehub.com/pixie-name-generator/",
+  "slug": "pixie-name-generator",
+  "layout": "character",
+  "number": "1000+",
+  "title": "1000+ Mischievous Pixie Names With Meanings",
+  "board": "Fantasy Character Names",
+  "feed": "fantasy-character-names",
+  "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-13/pixie-name-generator.png",
+  "route": "csv"
+ },
+ {
+  "date": "2026-12-13",
+  "url": "https://characternamehub.com/pokemon-region-name-generator/",
+  "slug": "pokemon-region-name-generator",
+  "layout": "character",
+  "number": "1500+",
+  "title": "1500+ Epic Pokemon Region Names With Meanings",
+  "board": "Pokemon Names",
+  "feed": "pokemon-names",
+  "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-13/pokemon-region-name-generator.png",
+  "route": "csv"
  }
 ]

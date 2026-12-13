@@ -6,7 +6,16 @@
 <atom:link href="https://characternamehub.com/pin-feeds/pokemon-names.xml" rel="self" type="application/rss+xml"/>
 <description>New name generator pins for the Pokemon Names board.</description>
 <language>en-us</language>
-<lastBuildDate>Fri, 11 Dec 2026 02:24:36 +0000</lastBuildDate>
+<lastBuildDate>Sun, 13 Dec 2026 04:25:07 +0000</lastBuildDate>
+<item>
+<title>1500+ Epic Pokemon Region Names With Meanings</title>
+<link>https://characternamehub.com/pokemon-region-name-generator/</link>
+<description>Build the world for your Pokemon fan game! Explore region names inspired by Japan, France, Hawaii and more, each with a meaning. Pick an inspiration and tap Generate.</description>
+<pubDate>Sun, 13 Dec 2026 04:25:07 +0000</pubDate>
+<guid isPermaLink="false">https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-13/pokemon-region-name-generator.png</guid>
+<enclosure url="https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-13/pokemon-region-name-generator.png" type="image/png" length="0"/>
+<media:content url="https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-13/pokemon-region-name-generator.png" medium="image" type="image/png" width="1080" height="1920"/>
+</item>
 <item>
 <title>200+ Bold Pokemon Trainer Names With Meanings</title>
 <link>https://characternamehub.com/pokemon-trainer-name-generator/</link>
