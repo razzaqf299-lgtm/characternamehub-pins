@@ -1702,5 +1702,77 @@
   "feed": "fantasy-character-names",
   "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-14/queen-name-generator.png",
   "route": "csv"
+ },
+ {
+  "date": "2026-12-15",
+  "url": "https://characternamehub.com/fantasy-character-names/wizard-name-generator/",
+  "slug": "wizard-name-generator",
+  "layout": "character",
+  "number": "2200+",
+  "title": "2200+ Mystic Wizard Names With Meanings",
+  "board": "Fantasy Character Names",
+  "feed": "fantasy-character-names",
+  "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-15/wizard-name-generator.png",
+  "route": "csv"
+ },
+ {
+  "date": "2026-12-15",
+  "url": "https://characternamehub.com/sims-name-generator/",
+  "slug": "sims-name-generator",
+  "layout": "list",
+  "number": "2100+",
+  "title": "2100+ Charming Sims Names With Meanings",
+  "board": "Game & Anime Names",
+  "feed": "game-anime-names",
+  "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-15/sims-name-generator.png",
+  "route": "csv"
+ },
+ {
+  "date": "2026-12-15",
+  "url": "https://characternamehub.com/romance-novel-title-generator/",
+  "slug": "romance-novel-title-generator",
+  "layout": "character",
+  "number": "1200+",
+  "title": "1200+ Swoon-Worthy Romance Novel Titles With Story Premises",
+  "board": "Game & Anime Names",
+  "feed": "game-anime-names",
+  "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-15/romance-novel-title-generator.png",
+  "route": "csv"
+ },
+ {
+  "date": "2026-12-15",
+  "url": "https://characternamehub.com/fanfiction-title-generator/",
+  "slug": "fanfiction-title-generator",
+  "layout": "character",
+  "number": "1200+",
+  "title": "1200+ Cozy Fanfiction Titles With Story Premises",
+  "board": "Game & Anime Names",
+  "feed": "game-anime-names",
+  "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-15/fanfiction-title-generator.png",
+  "route": "csv"
+ },
+ {
+  "date": "2026-12-15",
+  "url": "https://characternamehub.com/spidersona-name-generator/",
+  "slug": "spidersona-name-generator",
+  "layout": "character",
+  "number": "4400+",
+  "title": "4400+ Epic Spidersona Names With Meanings",
+  "board": "Game & Anime Names",
+  "feed": "game-anime-names",
+  "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-15/spidersona-name-generator.png",
+  "route": "csv"
+ },
+ {
+  "date": "2026-12-15",
+  "url": "https://characternamehub.com/fantasy-character-names/dwarf-name-generator/",
+  "slug": "dwarf-name-generator",
+  "layout": "character",
+  "number": "4700+",
+  "title": "4700+ Legendary Dwarf Names With Meanings",
+  "board": "Fantasy Character Names",
+  "feed": "fantasy-character-names",
+  "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-15/dwarf-name-generator.png",
+  "route": "csv"
  }
 ]
