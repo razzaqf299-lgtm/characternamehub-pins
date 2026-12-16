@@ -1774,5 +1774,77 @@
   "feed": "fantasy-character-names",
   "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-15/dwarf-name-generator.png",
   "route": "csv"
+ },
+ {
+  "date": "2026-12-16",
+  "url": "https://characternamehub.com/archangel-name-generator/",
+  "slug": "archangel-name-generator",
+  "layout": "character",
+  "number": "1000+",
+  "title": "1000+ Divine Archangel Names With Meanings",
+  "board": "Fantasy Character Names",
+  "feed": "fantasy-character-names",
+  "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-16/archangel-name-generator.png",
+  "route": "csv"
+ },
+ {
+  "date": "2026-12-16",
+  "url": "https://characternamehub.com/undertale-name-generator/",
+  "slug": "undertale-name-generator",
+  "layout": "list",
+  "number": "850+",
+  "title": "850+ Punny Undertale Names With Meanings",
+  "board": "Game & Anime Names",
+  "feed": "game-anime-names",
+  "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-16/undertale-name-generator.png",
+  "route": "csv"
+ },
+ {
+  "date": "2026-12-16",
+  "url": "https://characternamehub.com/fnaf-name-generator/",
+  "slug": "fnaf-name-generator",
+  "layout": "character",
+  "number": "8300+",
+  "title": "8300+ Creepy FNAF Names With Meanings",
+  "board": "Game & Anime Names",
+  "feed": "game-anime-names",
+  "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-16/fnaf-name-generator.png",
+  "route": "csv"
+ },
+ {
+  "date": "2026-12-16",
+  "url": "https://characternamehub.com/dark-lord-name-generator/",
+  "slug": "dark-lord-name-generator",
+  "layout": "character",
+  "number": "6800+",
+  "title": "6800+ Sinister Dark Lord Names With Meanings",
+  "board": "Fantasy Character Names",
+  "feed": "fantasy-character-names",
+  "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-16/dark-lord-name-generator.png",
+  "route": "csv"
+ },
+ {
+  "date": "2026-12-16",
+  "url": "https://characternamehub.com/fantasy-character-names/halfling-name-generator/",
+  "slug": "halfling-name-generator",
+  "layout": "character",
+  "number": "147200+",
+  "title": "147200+ Cozy Halfling Names With Meanings",
+  "board": "Fantasy Character Names",
+  "feed": "fantasy-character-names",
+  "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-16/halfling-name-generator.png",
+  "route": "csv"
+ },
+ {
+  "date": "2026-12-16",
+  "url": "https://characternamehub.com/fantasy-character-names/lich-name-generator/",
+  "slug": "lich-name-generator",
+  "layout": "character",
+  "number": "1500+",
+  "title": "1500+ Dreadful Lich Names With Meanings",
+  "board": "Fantasy Character Names",
+  "feed": "fantasy-character-names",
+  "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-16/lich-name-generator.png",
+  "route": "csv"
  }
 ]
