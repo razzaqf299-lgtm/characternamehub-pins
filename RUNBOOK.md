@@ -70,6 +70,23 @@ Gives the H1, `number` (stated number on the page, else the rounded count of uni
 generator really produces, else 500+), and 12 male / 12 female names when the tool splits by gender.
 Numbers never use commas (1800+, not 1,800+).
 
+### List-pin names (Hamza's rule since 2026-12-17)
+Hamza's audit found list pins with robotic names (Tiller Miller, Dice Venom / Jazz Venom / Ruby Venom,
+Vajros / Vajren / Vajrah). The 12 + 12 names in `state/data/SLUG.json` are a random sample and must NOT
+go on a pin as they are. For the day's list pin:
+```bash
+node extract.js pages/SLUG.html 250 > work/SLUG.pool.json     # many real names from the generator
+python3 name_check.py --pick work/SLUG.pool.json --out work/SLUG.names.json
+```
+Then read the 24 names yourself and swap anything that still looks machine-made: a plain English word
+or two glued together (Voltwire, Sanction), a pun on a phrase (Poppy Fields), technique or place names
+mixed into a person list, or a name that doesn't fit the tool's world. Swap only for other names from
+the same pool, keep names to 16 characters or less so the columns stay readable, and run
+`python3 name_check.py --spec work/SLUG.spec.json` on the compose spec; it must print OK. If `--pick`
+reports that the pool is too small (stem-built generators like Klingon or Draenei), put
+`"name_check": {"cross": false, "titles": [...]}` in the spec as its doc explains. Use the big-number
+heading (`"split_heading": true`) on list pins.
+
 ## 4. Choose the layout: 5 text overlays + 1 name list per day (Hamza's rule since 2026-12-09)
 Hamza's outbound clicks come mostly from the **text overlay** design (`character` layout), so every
 day has **exactly 1 `list` pin and 5 `character` pins**. Do not decide by tool type alone.
@@ -120,7 +137,8 @@ Write a spec JSON and run `python3 compose.py spec.json`:
 - `subject` = short creature/tool name from the H1 (e.g. "Dark Elf", "Fantasy Kingdom").
   `noun` defaults to "Names"; use "Titles", "Techniques" etc. only when that is what the tool makes.
 - Heading colors must suit the painting (`accent` = heading color, `glow` = glow color for character layout).
-- Look at the result (downscale and Read it): text readable, heading not covering the face, names fit.
+- Look at the result (downscale and Read it): text readable, heading not covering the face, names fit,
+  and every name on a list pin reads like a real name (see "List-pin names" in step 3).
 
 ## 7. Upload
 Copy the PNG to `pins/DATE/SLUG.png` in this repo, commit and push. The public link is
@@ -152,6 +170,13 @@ python3 feeds.py add FEED_SLUG --title "TITLE" --desc "DESCRIPTION" --link TOOL_
 ```
 Then commit and push (the image, the feed file, and the log together). Pinterest picks up new items
 within ~24 hours and publishes them on the feed's board, oldest first. Do not use Metricool any more.
+
+## Replacing a pin (re-made pins)
+When Hamza asks for a pin to be re-made (e.g. after an audit), make a fresh pin for the same URL
+(new painting, new title adjective, rewritten description), save it as `pins/DATE/SLUG-v2.png`, put it
+in `csv/replacements/DATE.csv` (not in `csv/`, so it is not counted as a new campaign pin) and record it
+in `state/replacements.json` with the title and image of the pin it replaces. `check_urls.py` counts
+replacement dates for the weekly-repeat rule. Tell Hamza which old pins to delete on Pinterest.
 
 ## 11. Log and report
 Before committing a bulk-upload CSV, run `python3 check_urls.py --csv csv/DATE.csv`. It must print OK,

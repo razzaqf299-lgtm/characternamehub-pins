@@ -1913,10 +1913,11 @@
   "slug": "mythology-name-generator",
   "layout": "list",
   "number": "5300+",
-  "title": "5300+ Legendary Mythology Names With Meanings",
+  "title": "5300+ Divine Mythology Names With Meanings",
   "board": "Fantasy Character Names",
   "feed": "fantasy-character-names",
-  "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-17/mythology-name-generator.png",
-  "route": "csv"
+  "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-17/mythology-name-generator-v2.png",
+  "route": "csv",
+  "note": "moved to csv/replacements/2026-12-17.csv with hand-checked names"
  }
 ]

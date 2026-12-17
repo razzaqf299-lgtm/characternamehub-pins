@@ -12,8 +12,8 @@ Usage:
   check_urls.py [--date YYYY-MM-DD] URL ...   # before making pins: are these URLs allowed?
   check_urls.py --csv csv/DATE.csv            # before pushing a CSV: are its links allowed on DATE?
 
-"Already pinned" = every url in state/log.json, every <item> link in feeds/*.xml and every Link in
-csv/*.csv, each with its pin date (rows of the date being checked are ignored). URLs are compared
+"Already pinned" = every url in state/log.json, every <item> link in feeds/*.xml, every Link in
+csv/*.csv and every url in state/replacements.json (re-made pins), each with its pin date (rows of the date being checked are ignored). URLs are compared
 lowercased, without trailing slash and ignoring the /fantasy-character-names/ prefix.
 Exits 1 and lists the offenders if any URL breaks the rule.
 """
@@ -55,6 +55,10 @@ def last_pins(exclude_date=None):
         d = os.path.splitext(os.path.basename(f))[0]
         for r in csv.DictReader(open(f, encoding="utf-8")):
             add(r["Link"], d)
+    rp = os.path.join(HERE, "state", "replacements.json")  # re-made pins (csv/replacements/) count on their date
+    if os.path.exists(rp):
+        for e in json.load(open(rp)):
+            add(e["url"], e.get("date"))
     return seen
 
 
