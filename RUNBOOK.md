@@ -1,13 +1,13 @@
 # Daily Pinterest pin run — characternamehub.com
 
 Each daily run makes **6 pins** for 6 different tool pages (5 per day until 2026-12-08; Hamza raised it to 6 from 2026-12-09) and publishes them through
-**Pinterest RSS auto-publish** (Metricool's free plan stops at 20 pins/month, so it is no longer used). The campaign runs for **30 days** (Nov 17 – Dec 16, 2026, UTC run dates), ending at **154 pins** (106 after Dec 8 + 6 × 8 days).
+**Pinterest RSS auto-publish** (Metricool's free plan stops at 20 pins/month, so it is no longer used). The first campaign ran Nov 17 – Dec 16, 2026 (154 pins). Hamza extended it by **30 days** (Dec 17, 2026 – Jan 15, 2027, UTC run dates, 6 pins a day), so it now ends at **334 pins** (154 + 6 × 30).
 
 Never pin test designs. Never reuse a URL that is already in `state/log.json`.
 
 **No repeated URLs (Hamza's rule since 2026-12-06):** a tool URL must never be pinned a second time before at
-least one full month of regular pinning is complete. For this 30-day campaign that means every one of the
-154 pins links to a different tool. `check_urls.py` enforces it at two points (steps 2 and 11). If it
+least one full month of regular pinning is complete. For this campaign (including the 30-day extension) that means every one of the
+334 pins links to a different tool. `check_urls.py` enforces it at two points (steps 2 and 11). If it
 prints "REPEATED URL", drop that URL, take the next unused one from the queue, and never override the check.
 
 ## 0. Setup
@@ -23,7 +23,7 @@ Hamza's site serves them at `https://characternamehub.com/pin-feeds/<slug>.xml` 
 
 ## 1. Check the campaign
 Read `state/log.json` (a list of posted pins). Stop and report "campaign finished" if it already has
-154 entries or today's UTC date is after 2026-12-16 (if fewer than 6 slots remain below 154, make only that many). Skip any URL listed in `state/skip.txt`.
+334 entries or today's UTC date is after 2027-01-15 (if fewer than 6 slots remain below 334, make only that many). Skip any URL listed in `state/skip.txt`.
 
 ## 2. Pick 6 URLs
 **Every pin must link to a URL that has never been pinned before — on any day, by any route.**
