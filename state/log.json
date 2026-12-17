@@ -1846,5 +1846,77 @@
   "feed": "fantasy-character-names",
   "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-16/lich-name-generator.png",
   "route": "csv"
+ },
+ {
+  "date": "2026-12-17",
+  "url": "https://characternamehub.com/creepypasta-name-generator/",
+  "slug": "creepypasta-name-generator",
+  "layout": "character",
+  "number": "900+",
+  "title": "900+ Chilling Creepypasta Names With Meanings",
+  "board": "Game & Anime Names",
+  "feed": "game-anime-names",
+  "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-17/creepypasta-name-generator.png",
+  "route": "csv"
+ },
+ {
+  "date": "2026-12-17",
+  "url": "https://characternamehub.com/random-pokemon-generator/",
+  "slug": "random-pokemon-generator",
+  "layout": "character",
+  "number": "1025+",
+  "title": "1025+ Random Pokemon Picks With Stats and Shiny Mode",
+  "board": "Pokemon Names",
+  "feed": "pokemon-names",
+  "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-17/random-pokemon-generator.png",
+  "route": "csv"
+ },
+ {
+  "date": "2026-12-17",
+  "url": "https://characternamehub.com/fantasy-forest-name-generator/",
+  "slug": "fantasy-forest-name-generator",
+  "layout": "character",
+  "number": "550+",
+  "title": "550+ Enchanted Fantasy Forest Names With Meanings",
+  "board": "Fantasy Place Names",
+  "feed": "fantasy-place-names",
+  "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-17/fantasy-forest-name-generator.png",
+  "route": "csv"
+ },
+ {
+  "date": "2026-12-17",
+  "url": "https://characternamehub.com/cleric-name-generator/",
+  "slug": "cleric-name-generator",
+  "layout": "character",
+  "number": "30200+",
+  "title": "30200+ Holy Cleric Names With Meanings",
+  "board": "Fantasy Character Names",
+  "feed": "fantasy-character-names",
+  "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-17/cleric-name-generator.png",
+  "route": "csv"
+ },
+ {
+  "date": "2026-12-17",
+  "url": "https://characternamehub.com/fakemon-generator/",
+  "slug": "fakemon-generator",
+  "layout": "character",
+  "number": "3400+",
+  "title": "3400+ Creative Fakemon Ideas With Names and Types",
+  "board": "Pokemon Names",
+  "feed": "pokemon-names",
+  "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-17/fakemon-generator.png",
+  "route": "csv"
+ },
+ {
+  "date": "2026-12-17",
+  "url": "https://characternamehub.com/mythology-name-generator/",
+  "slug": "mythology-name-generator",
+  "layout": "list",
+  "number": "5300+",
+  "title": "5300+ Legendary Mythology Names With Meanings",
+  "board": "Fantasy Character Names",
+  "feed": "fantasy-character-names",
+  "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-17/mythology-name-generator.png",
+  "route": "csv"
  }
 ]
