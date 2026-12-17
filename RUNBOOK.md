@@ -3,12 +3,16 @@
 Each daily run makes **6 pins** for 6 different tool pages (5 per day until 2026-12-08; Hamza raised it to 6 from 2026-12-09) and publishes them through
 **Pinterest RSS auto-publish** (Metricool's free plan stops at 20 pins/month, so it is no longer used). The first campaign ran Nov 17 – Dec 16, 2026 (154 pins). Hamza extended it by **30 days** (Dec 17, 2026 – Jan 15, 2027, UTC run dates, 6 pins a day), so it now ends at **334 pins** (154 + 6 × 30).
 
-Never pin test designs. Never reuse a URL that is already in `state/log.json`.
+Never pin test designs.
 
-**No repeated URLs (Hamza's rule since 2026-12-06):** a tool URL must never be pinned a second time before at
-least one full month of regular pinning is complete. For this campaign (including the 30-day extension) that means every one of the
-334 pins links to a different tool. `check_urls.py` enforces it at two points (steps 2 and 11). If it
-prints "REPEATED URL", drop that URL, take the next unused one from the queue, and never override the check.
+**Unique URLs first, then weekly repeats (Hamza's rule since 2026-12-17):**
+1. Pin every never-pinned URL in `queue.txt` (queue order) before any repeat.
+2. Only when the queue has **no never-pinned URL left** may an already-pinned URL be pinned again, and
+   **at most once a week**: its most recent pin must be at least 7 days before today. Repeats are taken in
+   queue (demand) order among the URLs that are eligible.
+3. URLs in `state/skip.txt` are never pinned. A URL never appears twice in one day.
+`check_urls.py` enforces this at two points (steps 2 and 11). If it prints "URL RULE BROKEN", drop that
+URL, take the next one from `python3 check_urls.py --pick`, and never override the check.
 
 ## 0. Setup
 ```bash
@@ -26,16 +30,17 @@ Read `state/log.json` (a list of posted pins). Stop and report "campaign finishe
 334 entries or today's UTC date is after 2027-01-15 (if fewer than 6 slots remain below 334, make only that many). Skip any URL listed in `state/skip.txt`.
 
 ## 2. Pick 6 URLs
-**Every pin must link to a URL that has never been pinned before — on any day, by any route.**
-Build the "already pinned" set from ALL of these, then take the first 6 URLs from `queue.txt` not in it:
-- every `url` in `state/log.json`;
-- every URL in `state/skip.txt` (lines starting with `#` are comments) — includes pages Hamza pinned
-  by hand before the campaign;
-- every `<link>` already in any `feeds/*.xml` file.
-Run `python3 check_urls.py URL1 URL2 URL3 URL4 URL5 URL6` on the 6 picks; it must print OK.
-Compare URLs normalized (lowercase, no trailing slash, ignore the `/fantasy-character-names/` path
-prefix, so the same tool page is never pinned twice under two paths). The 6 picked URLs must also be
-distinct from each other. If the queue runs out, stop and report it — never reuse a URL to fill a slot.
+Run `python3 check_urls.py --pick 6`. It prints the day's 6 URLs by the rule above: never-pinned queue
+URLs first (in queue order), and only when those run out, weekly repeats (marked `# REPEAT`). "Already
+pinned" means any URL in `state/log.json`, any `<link>` in `feeds/*.xml` or any `Link` in `csv/*.csv`
+(compared lowercased, no trailing slash, ignoring the `/fantasy-character-names/` prefix); `state/skip.txt`
+URLs are never pinned. Then run `python3 check_urls.py URL1 ... URL6`; it must print OK.
+If a page fails (404, or it redirects to a page that is already pinned), add it to `state/skip.txt` and pick
+again. If even repeats cannot fill 6 slots, make fewer and report it.
+
+**Repeat pins** (only after the never-pinned URLs run out) must be a fresh pin, never the old image: a new
+painting with a different scene or pose, a different adjective in the title and a rewritten description.
+Log them with `"repeat": true` and mention them in the report.
 
 **Pinterest demand comes first (Hamza's rule since 2026-12-06).** `queue.txt` is ordered by expected
 Pinterest demand, so taking URLs in queue order already prioritizes it. Top: fantasy aesthetics,
@@ -49,8 +54,8 @@ is added to `queue.txt`, insert it at the place its Pinterest demand deserves (n
 before Christmas, so every never-pinned elf tool (high elf, moon elf, Sindarin, blood elf, Bosmer…) sits at
 the top of `queue.txt` and goes out first. If a new elf page appears on the site (check the sitemap at
 `https://characternamehub.com/sitemap_index.xml` for "elf"/"elven" URLs not yet in the queue, log, skip list,
-feeds or CSVs), insert it at the top too. The no-repeat rule still wins: an elf URL that was already pinned is
-never pinned again, and when the unused elf tools run out, continue in normal queue order. For elf
+feeds or CSVs), insert it at the top too. Never-pinned URLs still come first: an elf URL that was already pinned only
+comes back under the weekly-repeat rule, and when the unused elf tools run out, continue in normal queue order. For elf
 paintings, prefer a wintry setting (snowy forest, frost, warm lantern light) so the pins feel seasonal, while
 keeping the elf itself instantly recognizable (pointed ears, elven clothing).
 
@@ -150,7 +155,7 @@ within ~24 hours and publishes them on the feed's board, oldest first. Do not us
 
 ## 11. Log and report
 Before committing a bulk-upload CSV, run `python3 check_urls.py --csv csv/DATE.csv`. It must print OK,
-meaning none of its links was pinned on an earlier day by any route (log, skip list, feeds, earlier CSVs).
+meaning every link is either never pinned before or a weekly repeat allowed by the rule above.
 Append to `state/log.json`: {date, url, slug, layout, number, title, board, feed, image_url, route: "rss"}.
 Commit and push. Check that `https://characternamehub.com/pin-feeds/FEED_SLUG.xml` returns HTTP 200 and
 contains the new item (if it returns 404, the WPCode snippet is not active yet — the items are still saved
