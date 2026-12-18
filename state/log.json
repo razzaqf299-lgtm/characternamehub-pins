@@ -1919,5 +1919,77 @@
   "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-17/mythology-name-generator-v2.png",
   "route": "csv",
   "note": "moved to csv/replacements/2026-12-17.csv with hand-checked names"
+ },
+ {
+  "date": "2026-12-18",
+  "url": "https://characternamehub.com/fantasy-character-names/vampire-name-generator/",
+  "slug": "vampire-name-generator",
+  "layout": "character",
+  "number": "1200+",
+  "title": "1200+ Immortal Vampire Names With Meanings",
+  "board": "Fantasy Character Names",
+  "feed": "fantasy-character-names",
+  "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-18/vampire-name-generator.png",
+  "route": "csv"
+ },
+ {
+  "date": "2026-12-18",
+  "url": "https://characternamehub.com/female-witch-name-generator/",
+  "slug": "female-witch-name-generator",
+  "layout": "character",
+  "number": "10900+",
+  "title": "10900+ Bewitching Female Witch Names With Meanings",
+  "board": "Fantasy Character Names",
+  "feed": "fantasy-character-names",
+  "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-18/female-witch-name-generator.png",
+  "route": "csv"
+ },
+ {
+  "date": "2026-12-18",
+  "url": "https://characternamehub.com/magical-girl-name-generator/",
+  "slug": "magical-girl-name-generator",
+  "layout": "character",
+  "number": "450+",
+  "title": "450+ Sparkling Magical Girl Names With Meanings",
+  "board": "Game & Anime Names",
+  "feed": "game-anime-names",
+  "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-18/magical-girl-name-generator.png",
+  "route": "csv"
+ },
+ {
+  "date": "2026-12-18",
+  "url": "https://characternamehub.com/fantasy-character-names/demon-hunter-name-generator/",
+  "slug": "demon-hunter-name-generator",
+  "layout": "character",
+  "number": "1100+",
+  "title": "1100+ Fearless Demon Hunter Names With Meanings",
+  "board": "Game & Anime Names",
+  "feed": "game-anime-names",
+  "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-18/demon-hunter-name-generator.png",
+  "route": "csv"
+ },
+ {
+  "date": "2026-12-18",
+  "url": "https://characternamehub.com/targaryen-name-generator/",
+  "slug": "targaryen-name-generator",
+  "layout": "character",
+  "number": "6200+",
+  "title": "6200+ Royal Targaryen Names With Meanings",
+  "board": "Game & Anime Names",
+  "feed": "game-anime-names",
+  "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-18/targaryen-name-generator.png",
+  "route": "csv"
+ },
+ {
+  "date": "2026-12-18",
+  "url": "https://characternamehub.com/demigod-name-generator/",
+  "slug": "demigod-name-generator",
+  "layout": "list",
+  "number": "1500+",
+  "title": "1500+ Heroic Demigod Names With Meanings",
+  "board": "Fantasy Character Names",
+  "feed": "fantasy-character-names",
+  "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-18/demigod-name-generator.png",
+  "route": "csv"
  }
 ]
