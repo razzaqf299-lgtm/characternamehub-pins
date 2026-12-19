@@ -1991,5 +1991,77 @@
   "feed": "fantasy-character-names",
   "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-18/demigod-name-generator.png",
   "route": "csv"
+ },
+ {
+  "date": "2026-12-19",
+  "url": "https://characternamehub.com/valyrian-name-generator/",
+  "slug": "valyrian-name-generator",
+  "layout": "list",
+  "number": "5300+",
+  "title": "5300+ Ancient Valyrian Names With Meanings",
+  "board": "Game & Anime Names",
+  "feed": "game-anime-names",
+  "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-19/valyrian-name-generator.png",
+  "route": "csv"
+ },
+ {
+  "date": "2026-12-19",
+  "url": "https://characternamehub.com/cryptid-name-generator/",
+  "slug": "cryptid-name-generator",
+  "layout": "character",
+  "number": "5400+",
+  "title": "5400+ Eerie Cryptid Names With Meanings",
+  "board": "Fantasy Creature Names",
+  "feed": "fantasy-creature-names",
+  "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-19/cryptid-name-generator.png",
+  "route": "csv"
+ },
+ {
+  "date": "2026-12-19",
+  "url": "https://characternamehub.com/harpy-name-generator/",
+  "slug": "harpy-name-generator",
+  "layout": "character",
+  "number": "1600+",
+  "title": "1600+ Fierce Harpy Names With Meanings",
+  "board": "Fantasy Creature Names",
+  "feed": "fantasy-creature-names",
+  "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-19/harpy-name-generator.png",
+  "route": "csv"
+ },
+ {
+  "date": "2026-12-19",
+  "url": "https://characternamehub.com/centaur-name-generator/",
+  "slug": "centaur-name-generator",
+  "layout": "character",
+  "number": "3200+",
+  "title": "3200+ Noble Centaur Names With Meanings",
+  "board": "Fantasy Creature Names",
+  "feed": "fantasy-creature-names",
+  "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-19/centaur-name-generator.png",
+  "route": "csv"
+ },
+ {
+  "date": "2026-12-19",
+  "url": "https://characternamehub.com/samurai-name-generator/",
+  "slug": "samurai-name-generator",
+  "layout": "character",
+  "number": "142100+",
+  "title": "142100+ Honorable Samurai Names With Meanings",
+  "board": "Fantasy Character Names",
+  "feed": "fantasy-character-names",
+  "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-19/samurai-name-generator.png",
+  "route": "csv"
+ },
+ {
+  "date": "2026-12-19",
+  "url": "https://characternamehub.com/pirate-name-generator/",
+  "slug": "pirate-name-generator",
+  "layout": "character",
+  "number": "87200+",
+  "title": "87200+ Swashbuckling Pirate Names With Meanings",
+  "board": "Fantasy Character Names",
+  "feed": "fantasy-character-names",
+  "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-19/pirate-name-generator.png",
+  "route": "csv"
  }
 ]
