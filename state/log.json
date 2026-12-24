@@ -2063,5 +2063,77 @@
   "feed": "fantasy-character-names",
   "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-19/pirate-name-generator.png",
   "route": "csv"
+ },
+ {
+  "date": "2026-12-24",
+  "url": "https://characternamehub.com/ninja-name-generator/",
+  "slug": "ninja-name-generator",
+  "layout": "list",
+  "number": "550+",
+  "title": "550+ Stealthy Ninja Names With Meanings",
+  "board": "Fantasy Character Names",
+  "feed": "fantasy-character-names",
+  "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-24/ninja-name-generator.png",
+  "route": "csv"
+ },
+ {
+  "date": "2026-12-24",
+  "url": "https://characternamehub.com/superhero-name-generator/",
+  "slug": "superhero-name-generator",
+  "layout": "character",
+  "number": "3000+",
+  "title": "3000+ Powerful Superhero Names With Meanings",
+  "board": "Game & Anime Names",
+  "feed": "game-anime-names",
+  "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-24/superhero-name-generator.png",
+  "route": "csv"
+ },
+ {
+  "date": "2026-12-24",
+  "url": "https://characternamehub.com/villain-name-generator/",
+  "slug": "villain-name-generator",
+  "layout": "character",
+  "number": "1500+",
+  "title": "1500+ Sinister Villain Names With Meanings",
+  "board": "Fantasy Character Names",
+  "feed": "fantasy-character-names",
+  "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-24/villain-name-generator.png",
+  "route": "csv"
+ },
+ {
+  "date": "2026-12-24",
+  "url": "https://characternamehub.com/supervillain-name-generator/",
+  "slug": "supervillain-name-generator",
+  "layout": "character",
+  "number": "3500+",
+  "title": "3500+ Diabolical Supervillain Names With Meanings",
+  "board": "Game & Anime Names",
+  "feed": "game-anime-names",
+  "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-24/supervillain-name-generator.png",
+  "route": "csv"
+ },
+ {
+  "date": "2026-12-24",
+  "url": "https://characternamehub.com/male-villain-name-generator/",
+  "slug": "male-villain-name-generator",
+  "layout": "character",
+  "number": "950+",
+  "title": "950+ Menacing Male Villain Names With Meanings",
+  "board": "Fantasy Character Names",
+  "feed": "fantasy-character-names",
+  "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-24/male-villain-name-generator.png",
+  "route": "csv"
+ },
+ {
+  "date": "2026-12-24",
+  "url": "https://characternamehub.com/demon-lord-name-generator/",
+  "slug": "demon-lord-name-generator",
+  "layout": "character",
+  "number": "5400+",
+  "title": "5400+ Infernal Demon Lord Names With Meanings",
+  "board": "Fantasy Character Names",
+  "feed": "fantasy-character-names",
+  "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-24/demon-lord-name-generator.png",
+  "route": "csv"
  }
 ]
