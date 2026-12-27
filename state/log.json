@@ -2279,5 +2279,77 @@
   "feed": "game-anime-names",
   "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-26/hunter-x-hunter-name-generator.png",
   "route": "csv"
+ },
+ {
+  "date": "2026-12-27",
+  "url": "https://characternamehub.com/manga-name-generator/",
+  "slug": "manga-name-generator",
+  "layout": "list",
+  "number": "1100+",
+  "title": "1100+ Dramatic Manga Names With Meanings",
+  "board": "Game & Anime Names",
+  "feed": "game-anime-names",
+  "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-27/manga-name-generator.png",
+  "route": "csv"
+ },
+ {
+  "date": "2026-12-27",
+  "url": "https://characternamehub.com/alchemist-name-generator/",
+  "slug": "alchemist-name-generator",
+  "layout": "character",
+  "number": "8200+",
+  "title": "8200+ Mystic Alchemist Names With Meanings",
+  "board": "Fantasy Character Names",
+  "feed": "fantasy-character-names",
+  "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-27/alchemist-name-generator.png",
+  "route": "csv"
+ },
+ {
+  "date": "2026-12-27",
+  "url": "https://characternamehub.com/fire-nation-name-generator/",
+  "slug": "fire-nation-name-generator",
+  "layout": "character",
+  "number": "2300+",
+  "title": "2300+ Fierce Fire Nation Names With Meanings",
+  "board": "Game & Anime Names",
+  "feed": "game-anime-names",
+  "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-27/fire-nation-name-generator.png",
+  "route": "csv"
+ },
+ {
+  "date": "2026-12-27",
+  "url": "https://characternamehub.com/water-tribe-name-generator/",
+  "slug": "water-tribe-name-generator",
+  "layout": "character",
+  "number": "600+",
+  "title": "600+ Graceful Water Tribe Names With Meanings",
+  "board": "Game & Anime Names",
+  "feed": "game-anime-names",
+  "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-27/water-tribe-name-generator.png",
+  "route": "csv"
+ },
+ {
+  "date": "2026-12-27",
+  "url": "https://characternamehub.com/haunted-house-name-generator/",
+  "slug": "haunted-house-name-generator",
+  "layout": "character",
+  "number": "1900+",
+  "title": "1900+ Creepy Haunted House Names With Meanings",
+  "board": "Fantasy Place Names",
+  "feed": "fantasy-place-names",
+  "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-27/haunted-house-name-generator.png",
+  "route": "csv"
+ },
+ {
+  "date": "2026-12-27",
+  "url": "https://characternamehub.com/hobgoblin-name-generator/",
+  "slug": "hobgoblin-name-generator",
+  "layout": "character",
+  "number": "22400+",
+  "title": "22400+ Warlike Hobgoblin Names With Meanings",
+  "board": "Fantasy Character Names",
+  "feed": "fantasy-character-names",
+  "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-27/hobgoblin-name-generator.png",
+  "route": "csv"
  }
 ]
