@@ -2351,5 +2351,77 @@
   "feed": "fantasy-character-names",
   "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-27/hobgoblin-name-generator.png",
   "route": "csv"
+ },
+ {
+  "date": "2026-12-28",
+  "url": "https://characternamehub.com/duergar-name-generator/",
+  "slug": "duergar-name-generator",
+  "layout": "character",
+  "number": "13600+",
+  "title": "13600+ Grim Duergar Names With Meanings",
+  "board": "Fantasy Character Names",
+  "feed": "fantasy-character-names",
+  "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-28/duergar-name-generator.png",
+  "route": "csv"
+ },
+ {
+  "date": "2026-12-28",
+  "url": "https://characternamehub.com/lizardfolk-name-generator/",
+  "slug": "lizardfolk-name-generator",
+  "layout": "character",
+  "number": "3900+",
+  "title": "3900+ Cold-Blooded Lizardfolk Names With Meanings",
+  "board": "Fantasy Character Names",
+  "feed": "fantasy-character-names",
+  "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-28/lizardfolk-name-generator.png",
+  "route": "csv"
+ },
+ {
+  "date": "2026-12-28",
+  "url": "https://characternamehub.com/changeling-name-generator/",
+  "slug": "changeling-name-generator",
+  "layout": "character",
+  "number": "4000+",
+  "title": "4000+ Mysterious Changeling Names With Meanings",
+  "board": "Fantasy Character Names",
+  "feed": "fantasy-character-names",
+  "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-28/changeling-name-generator.png",
+  "route": "csv"
+ },
+ {
+  "date": "2026-12-28",
+  "url": "https://characternamehub.com/hag-name-generator/",
+  "slug": "hag-name-generator",
+  "layout": "character",
+  "number": "28000+",
+  "title": "28000+ Wicked Hag Names With Meanings",
+  "board": "Fantasy Creature Names",
+  "feed": "fantasy-creature-names",
+  "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-28/hag-name-generator.png",
+  "route": "csv"
+ },
+ {
+  "date": "2026-12-28",
+  "url": "https://characternamehub.com/fantasy-character-names/gnome-name-generator/",
+  "slug": "gnome-name-generator",
+  "layout": "list",
+  "number": "158100+",
+  "title": "158100+ Whimsical Gnome Names With Meanings",
+  "board": "Fantasy Character Names",
+  "feed": "fantasy-character-names",
+  "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-28/gnome-name-generator.png",
+  "route": "csv"
+ },
+ {
+  "date": "2026-12-28",
+  "url": "https://characternamehub.com/firbolg-name-generator/",
+  "slug": "firbolg-name-generator",
+  "layout": "character",
+  "number": "5000+",
+  "title": "5000+ Gentle Firbolg Names With Meanings",
+  "board": "Fantasy Character Names",
+  "feed": "fantasy-character-names",
+  "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-28/firbolg-name-generator.png",
+  "route": "csv"
  }
 ]
