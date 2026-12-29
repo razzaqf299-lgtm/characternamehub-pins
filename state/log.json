@@ -2423,5 +2423,77 @@
   "feed": "fantasy-character-names",
   "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-28/firbolg-name-generator.png",
   "route": "csv"
+ },
+ {
+  "date": "2026-12-29",
+  "url": "https://characternamehub.com/familiar-name-generator/",
+  "slug": "familiar-name-generator",
+  "layout": "list",
+  "number": "6200+",
+  "title": "6200+ Enchanting Familiar Names With Meanings",
+  "board": "Fantasy Creature Names",
+  "feed": "fantasy-creature-names",
+  "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-29/familiar-name-generator.png",
+  "route": "csv"
+ },
+ {
+  "date": "2026-12-29",
+  "url": "https://characternamehub.com/hellhound-name-generator/",
+  "slug": "hellhound-name-generator",
+  "layout": "character",
+  "number": "13200+",
+  "title": "13200+ Infernal Hellhound Names With Meanings",
+  "board": "Fantasy Creature Names",
+  "feed": "fantasy-creature-names",
+  "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-29/hellhound-name-generator.png",
+  "route": "csv"
+ },
+ {
+  "date": "2026-12-29",
+  "url": "https://characternamehub.com/clan-name-generator/",
+  "slug": "clan-name-generator",
+  "layout": "character",
+  "number": "1600+",
+  "title": "1600+ Fierce Clan Names With Meanings",
+  "board": "Fantasy Place Names",
+  "feed": "fantasy-place-names",
+  "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-29/clan-name-generator.png",
+  "route": "csv"
+ },
+ {
+  "date": "2026-12-29",
+  "url": "https://characternamehub.com/satyr-name-generator/",
+  "slug": "satyr-name-generator",
+  "layout": "character",
+  "number": "13700+",
+  "title": "13700+ Playful Satyr Names With Meanings",
+  "board": "Fantasy Character Names",
+  "feed": "fantasy-character-names",
+  "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-29/satyr-name-generator.png",
+  "route": "csv"
+ },
+ {
+  "date": "2026-12-29",
+  "url": "https://characternamehub.com/secret-agent-name-generator/",
+  "slug": "secret-agent-name-generator",
+  "layout": "character",
+  "number": "3900+",
+  "title": "3900+ Cool Secret Agent Names With Meanings",
+  "board": "Game & Anime Names",
+  "feed": "game-anime-names",
+  "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-29/secret-agent-name-generator.png",
+  "route": "csv"
+ },
+ {
+  "date": "2026-12-29",
+  "url": "https://characternamehub.com/anime-attack-name-generator/",
+  "slug": "anime-attack-name-generator",
+  "layout": "character",
+  "number": "3700+",
+  "title": "3700+ Epic Anime Attack Names With Meanings",
+  "board": "Game & Anime Names",
+  "feed": "game-anime-names",
+  "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-29/anime-attack-name-generator.png",
+  "route": "csv"
  }
 ]
