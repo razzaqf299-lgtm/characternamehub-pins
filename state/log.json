@@ -2495,5 +2495,77 @@
   "feed": "game-anime-names",
   "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-29/anime-attack-name-generator.png",
   "route": "csv"
+ },
+ {
+  "date": "2026-12-30",
+  "url": "https://characternamehub.com/kenku-name-generator/",
+  "slug": "kenku-name-generator",
+  "layout": "character",
+  "number": "500+",
+  "title": "500+ Mysterious Kenku Names With Meanings",
+  "board": "Fantasy Character Names",
+  "feed": "fantasy-character-names",
+  "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-30/kenku-name-generator.png",
+  "route": "csv"
+ },
+ {
+  "date": "2026-12-30",
+  "url": "https://characternamehub.com/triton-name-generator/",
+  "slug": "triton-name-generator",
+  "layout": "list",
+  "number": "2700+",
+  "title": "2700+ Noble Triton Names With Meanings",
+  "board": "Fantasy Character Names",
+  "feed": "fantasy-character-names",
+  "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-30/triton-name-generator.png",
+  "route": "csv"
+ },
+ {
+  "date": "2026-12-30",
+  "url": "https://characternamehub.com/island-name-generator/",
+  "slug": "island-name-generator",
+  "layout": "character",
+  "number": "800+",
+  "title": "800+ Legendary Island Names With Meanings",
+  "board": "Fantasy Place Names",
+  "feed": "fantasy-place-names",
+  "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-30/island-name-generator.png",
+  "route": "csv"
+ },
+ {
+  "date": "2026-12-30",
+  "url": "https://characternamehub.com/fantasy-nation-name-generator/",
+  "slug": "fantasy-nation-name-generator",
+  "layout": "character",
+  "number": "4900+",
+  "title": "4900+ Majestic Fantasy Nation Names With Meanings",
+  "board": "Fantasy Place Names",
+  "feed": "fantasy-place-names",
+  "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-30/fantasy-nation-name-generator.png",
+  "route": "csv"
+ },
+ {
+  "date": "2026-12-30",
+  "url": "https://characternamehub.com/planet-name-generator/",
+  "slug": "planet-name-generator",
+  "layout": "character",
+  "number": "4000+",
+  "title": "4000+ Otherworldly Planet Names With Meanings",
+  "board": "Fantasy Place Names",
+  "feed": "fantasy-place-names",
+  "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-30/planet-name-generator.png",
+  "route": "csv"
+ },
+ {
+  "date": "2026-12-30",
+  "url": "https://characternamehub.com/settlement-name-generator/",
+  "slug": "settlement-name-generator",
+  "layout": "character",
+  "number": "1200+",
+  "title": "1200+ Cozy Settlement Names With Meanings",
+  "board": "Fantasy Place Names",
+  "feed": "fantasy-place-names",
+  "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-30/settlement-name-generator.png",
+  "route": "csv"
  }
 ]
