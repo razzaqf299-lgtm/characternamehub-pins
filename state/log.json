@@ -2567,5 +2567,77 @@
   "feed": "fantasy-place-names",
   "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-30/settlement-name-generator.png",
   "route": "csv"
+ },
+ {
+  "date": "2026-12-31",
+  "url": "https://characternamehub.com/goliath-name-generator/",
+  "slug": "goliath-name-generator",
+  "layout": "character",
+  "number": "122900+",
+  "title": "122900+ Mighty Goliath Names With Meanings",
+  "board": "Fantasy Character Names",
+  "feed": "fantasy-character-names",
+  "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-31/goliath-name-generator.png",
+  "route": "csv"
+ },
+ {
+  "date": "2026-12-31",
+  "url": "https://characternamehub.com/lalafell-name-generator/",
+  "slug": "lalafell-name-generator",
+  "layout": "character",
+  "number": "2300+",
+  "title": "2300+ Adorable Lalafell Names With Meanings",
+  "board": "Game & Anime Names",
+  "feed": "game-anime-names",
+  "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-31/lalafell-name-generator.png",
+  "route": "csv"
+ },
+ {
+  "date": "2026-12-31",
+  "url": "https://characternamehub.com/fantasy-island-name-generator/",
+  "slug": "fantasy-island-name-generator",
+  "layout": "character",
+  "number": "600+",
+  "title": "600+ Enchanted Fantasy Island Names With Meanings",
+  "board": "Fantasy Place Names",
+  "feed": "fantasy-place-names",
+  "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-31/fantasy-island-name-generator.png",
+  "route": "csv"
+ },
+ {
+  "date": "2026-12-31",
+  "url": "https://characternamehub.com/jutsu-generator/",
+  "slug": "jutsu-generator",
+  "layout": "character",
+  "number": "1800+",
+  "title": "1800+ Powerful Jutsu Names With Meanings",
+  "board": "Game & Anime Names",
+  "feed": "game-anime-names",
+  "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-31/jutsu-generator.png",
+  "route": "csv"
+ },
+ {
+  "date": "2026-12-31",
+  "url": "https://characternamehub.com/fallout-name-generator/",
+  "slug": "fallout-name-generator",
+  "layout": "character",
+  "number": "2000+",
+  "title": "2000+ Gritty Fallout Names With Meanings",
+  "board": "Game & Anime Names",
+  "feed": "game-anime-names",
+  "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-31/fallout-name-generator.png",
+  "route": "csv"
+ },
+ {
+  "date": "2026-12-31",
+  "url": "https://characternamehub.com/genie-name-generator/",
+  "slug": "genie-name-generator",
+  "layout": "list",
+  "number": "550+",
+  "title": "550+ Mystical Genie Names With Meanings",
+  "board": "Fantasy Character Names",
+  "feed": "fantasy-character-names",
+  "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-31/genie-name-generator.png",
+  "route": "csv"
  }
 ]
