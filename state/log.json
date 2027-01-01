@@ -2639,5 +2639,77 @@
   "feed": "fantasy-character-names",
   "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-31/genie-name-generator.png",
   "route": "csv"
+ },
+ {
+  "date": "2027-01-01",
+  "url": "https://characternamehub.com/worgen-name-generator/",
+  "slug": "worgen-name-generator",
+  "layout": "list",
+  "number": "4500+",
+  "title": "4500+ Cursed Worgen Names With Meanings",
+  "board": "Game & Anime Names",
+  "feed": "game-anime-names",
+  "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2027-01-01/worgen-name-generator.png",
+  "route": "csv"
+ },
+ {
+  "date": "2027-01-01",
+  "url": "https://characternamehub.com/barbarian-name-generator/",
+  "slug": "barbarian-name-generator",
+  "layout": "character",
+  "number": "22900+",
+  "title": "22900+ Fierce Barbarian Names With Meanings",
+  "board": "Fantasy Character Names",
+  "feed": "fantasy-character-names",
+  "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2027-01-01/barbarian-name-generator.png",
+  "route": "csv"
+ },
+ {
+  "date": "2027-01-01",
+  "url": "https://characternamehub.com/paladin-name-generator/",
+  "slug": "paladin-name-generator",
+  "layout": "character",
+  "number": "9300+",
+  "title": "9300+ Holy Paladin Names With Meanings",
+  "board": "Game & Anime Names",
+  "feed": "game-anime-names",
+  "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2027-01-01/paladin-name-generator.png",
+  "route": "csv"
+ },
+ {
+  "date": "2027-01-01",
+  "url": "https://characternamehub.com/fantasy-character-names/goblin-name-generator/",
+  "slug": "goblin-name-generator",
+  "layout": "character",
+  "number": "32000+",
+  "title": "32000+ Sneaky Goblin Names With Meanings",
+  "board": "Fantasy Character Names",
+  "feed": "fantasy-character-names",
+  "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2027-01-01/goblin-name-generator.png",
+  "route": "csv"
+ },
+ {
+  "date": "2027-01-01",
+  "url": "https://characternamehub.com/leonin-name-generator/",
+  "slug": "leonin-name-generator",
+  "layout": "character",
+  "number": "6100+",
+  "title": "6100+ Noble Leonin Names With Meanings",
+  "board": "Fantasy Character Names",
+  "feed": "fantasy-character-names",
+  "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2027-01-01/leonin-name-generator.png",
+  "route": "csv"
+ },
+ {
+  "date": "2027-01-01",
+  "url": "https://characternamehub.com/cursed-technique-generator/",
+  "slug": "cursed-technique-generator",
+  "layout": "character",
+  "number": "1900+",
+  "title": "1900+ Deadly Cursed Technique Names With Meanings",
+  "board": "Game & Anime Names",
+  "feed": "game-anime-names",
+  "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2027-01-01/cursed-technique-generator.png",
+  "route": "csv"
  }
 ]
