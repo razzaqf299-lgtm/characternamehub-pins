@@ -6,7 +6,16 @@
 <atom:link href="https://characternamehub.com/pin-feeds/fantasy-character-names.xml" rel="self" type="application/rss+xml"/>
 <description>New name generator pins for the Fantasy Character Names board.</description>
 <language>en-us</language>
-<lastBuildDate>Fri, 01 Jan 2027 01:25:11 +0000</lastBuildDate>
+<lastBuildDate>Sat, 02 Jan 2027 02:24:25 +0000</lastBuildDate>
+<item>
+<title>2800+ Serpentine Yuan-ti Names With Meanings</title>
+<link>https://characternamehub.com/yuan-ti-name-generator/</link>
+<description>Slither into your next D&amp;D campaign! Get original hissing yuan-ti names for purebloods, malisons and abominations, each with a meaning. Pick a type and tap Generate.</description>
+<pubDate>Sat, 02 Jan 2027 02:24:25 +0000</pubDate>
+<guid isPermaLink="false">https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2027-01-02/yuan-ti-name-generator.png</guid>
+<enclosure url="https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2027-01-02/yuan-ti-name-generator.png" type="image/png" length="0"/>
+<media:content url="https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2027-01-02/yuan-ti-name-generator.png" medium="image" type="image/png" width="1080" height="1920"/>
+</item>
 <item>
 <title>6100+ Noble Leonin Names With Meanings</title>
 <link>https://characternamehub.com/leonin-name-generator/</link>
@@ -357,15 +366,6 @@
 <guid isPermaLink="false">https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-13/bard-name-generator.png</guid>
 <enclosure url="https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-13/bard-name-generator.png" type="image/png" length="0"/>
 <media:content url="https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-13/bard-name-generator.png" medium="image" type="image/png" width="1080" height="1920"/>
-</item>
-<item>
-<title>2800+ Enchanting Nymph Names With Meanings</title>
-<link>https://characternamehub.com/nymph-name-generator/</link>
-<description>Discover names from Greek myth&#x27;s loveliest spirits! Explore Naiad, Nereid, Dryad, Oread, Aura and Lampad nymph names, each with a meaning. Pick a type and tap Generate.</description>
-<pubDate>Sat, 12 Dec 2026 03:25:18 +0000</pubDate>
-<guid isPermaLink="false">https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-12/nymph-name-generator.png</guid>
-<enclosure url="https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-12/nymph-name-generator.png" type="image/png" length="0"/>
-<media:content url="https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2026-12-12/nymph-name-generator.png" medium="image" type="image/png" width="1080" height="1920"/>
 </item>
 </channel>
 </rss>

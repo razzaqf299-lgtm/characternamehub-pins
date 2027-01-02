@@ -2711,5 +2711,77 @@
   "feed": "game-anime-names",
   "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2027-01-01/cursed-technique-generator.png",
   "route": "csv"
+ },
+ {
+  "date": "2027-01-02",
+  "url": "https://characternamehub.com/diablo-name-generator/",
+  "slug": "diablo-name-generator",
+  "layout": "list",
+  "number": "1200+",
+  "title": "1200+ Dark Diablo Names With Meanings",
+  "board": "Game & Anime Names",
+  "feed": "game-anime-names",
+  "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2027-01-02/diablo-name-generator.png",
+  "route": "csv"
+ },
+ {
+  "date": "2027-01-02",
+  "url": "https://characternamehub.com/bankai-generator/",
+  "slug": "bankai-generator",
+  "layout": "character",
+  "number": "3100+",
+  "title": "3100+ Powerful Bankai Names With Meanings",
+  "board": "Game & Anime Names",
+  "feed": "game-anime-names",
+  "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2027-01-02/bankai-generator.png",
+  "route": "csv"
+ },
+ {
+  "date": "2027-01-02",
+  "url": "https://characternamehub.com/wasteland-name-generator/",
+  "slug": "wasteland-name-generator",
+  "layout": "character",
+  "number": "2000+",
+  "title": "2000+ Rugged Wasteland Names With Meanings",
+  "board": "Game & Anime Names",
+  "feed": "game-anime-names",
+  "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2027-01-02/wasteland-name-generator.png",
+  "route": "csv"
+ },
+ {
+  "date": "2027-01-02",
+  "url": "https://characternamehub.com/pirate-ship-name-generator/",
+  "slug": "pirate-ship-name-generator",
+  "layout": "character",
+  "number": "850+",
+  "title": "850+ Fearsome Pirate Ship Names With Meanings",
+  "board": "Fantasy Place Names",
+  "feed": "fantasy-place-names",
+  "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2027-01-02/pirate-ship-name-generator.png",
+  "route": "csv"
+ },
+ {
+  "date": "2027-01-02",
+  "url": "https://characternamehub.com/imp-name-generator/",
+  "slug": "imp-name-generator",
+  "layout": "character",
+  "number": "1100+",
+  "title": "1100+ Mischievous Imp Names With Meanings",
+  "board": "Fantasy Creature Names",
+  "feed": "fantasy-creature-names",
+  "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2027-01-02/imp-name-generator.png",
+  "route": "csv"
+ },
+ {
+  "date": "2027-01-02",
+  "url": "https://characternamehub.com/yuan-ti-name-generator/",
+  "slug": "yuan-ti-name-generator",
+  "layout": "character",
+  "number": "2800+",
+  "title": "2800+ Serpentine Yuan-ti Names With Meanings",
+  "board": "Fantasy Character Names",
+  "feed": "fantasy-character-names",
+  "image_url": "https://raw.githubusercontent.com/razzaqf299-lgtm/characternamehub-pins/main/pins/2027-01-02/yuan-ti-name-generator.png",
+  "route": "csv"
  }
 ]
